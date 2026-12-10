@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+
+    <head>
+        <meta charset="utf-8">
+        <!-- Hace que el móvil use su ancho real en vez de simular una pantalla de escritorio -->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Maria Busanya Vilar · Facilitación de procesos</title>
+        <meta name="description"
+            content="Sesiones individuales de facilitación de procesos con Maria Busanya Vilar, online o presenciales en Barcelona. Un tiempo para sentirte, descubrirte y ampliar la conciencia de todo lo que eres.">
+
+        <!-- Avisa a buscadores de que existe la misma página en catalán -->
+        <link rel="alternate" hreflang="es" href="/">
+        <link rel="alternate" hreflang="ca" href="/ca/">
+
+        <!-- Vista previa al compartir el enlace por WhatsApp o redes (Open Graph) -->
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="es_ES">
+        <meta property="og:title" content="Maria Busanya Vilar · Facilitación de procesos">
+        <meta property="og:description"
+            content="¿Nos vemos y procesamos? Sesiones individuales, online o presenciales.">
+        <meta property="og:image" content="/img/logo-maria.png">
+
+        <!-- Iconos de la pestaña y del móvil -->
+        <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+        <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+        <!-- Precarga de las dos fuentes principales: llegan antes y el texto no "salta" -->
+        <link rel="preload" href="/fonts/fraunces-variable.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+
+        <!-- El orden importa: primero los tokens (las variables), después la base -->
+        <link rel="stylesheet" href="/css/tokens.css">
+        <link rel="stylesheet" href="/css/base.css">
+    </head>
+
+    <body>
+        <!-- Primer elemento al tabular: permite saltarse el menú -->
+        <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+        <header class="cabecera">
+            <!-- aria-label distingue los dos nav: el lector dice "navegación Principal" -->
+            <nav class="menu" aria-label="Principal">
+                <ul class="menu__lista">
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#que-es">Facilitación de procesos</a></li>
+                    <li><a href="#sesiones">Sesiones</a></li>
+                </ul>
+            </nav>
+
+            <!-- Selector de idioma: enlaces normales entre las dos versiones -->
+            <nav class="idiomas" aria-label="Idioma">
+                <ul class="idiomas__lista">
+                    <!-- aria-current="page" anuncia "página actual" en el idioma en el que estás.
+             "ES" se ve; "Castellano" solo lo oye el lector de pantalla.
+             aria-hidden="true" hace lo contrario: se ve, pero el lector se lo salta -->
+                    <li>
+                        <a href="/" lang="es" hreflang="es" aria-current="page">
+                            <span aria-hidden="true">ES</span><span class="solo-lectores">Castellano</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/ca/" lang="ca" hreflang="ca">
+                            <span aria-hidden="true">CA</span><span class="solo-lectores">Català</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- id="contenido" es el destino del enlace "Saltar al contenido" -->
+        <main id="contenido">
+            <!-- Las secciones llegan en el Paso 5b -->
+        </main>
+    </body>
+
+</html>
