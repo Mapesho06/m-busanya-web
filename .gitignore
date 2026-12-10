@@ -1,0 +1,16 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Secretos y variables de entorno: nunca al repo
+.env
+.env.*
+
+# Dependencias y builds, por si algún día los hay
+node_modules/
+dist/
+.netlify/
