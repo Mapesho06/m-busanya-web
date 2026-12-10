@@ -55,3 +55,62 @@
   font-style: italic;
   font-display: swap;
 }
+/* --- Reset mínimo --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* El ancho incluye relleno y borde: más fácil de calcular */
+}
+
+* {
+  margin: 0; /* Quitamos los márgenes por defecto; los ponemos nosotras donde hagan falta */
+}
+
+html {
+  scroll-behavior: smooth; /* Desplazamiento suave al pulsar enlaces internos (#sobre-mi) */
+  text-size-adjust: 100%;  /* Evita que el móvil agrande el texto por su cuenta al girarlo */
+}
+
+/* Si la persona ha pedido "reducir movimiento" en su sistema (por mareos,
+   epilepsia…), quitamos animaciones y desplazamiento suave */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--fondo-pagina);
+  color: var(--texto);
+  font-family: var(--fuente-texto);
+  font-size: var(--texto-m);
+  line-height: var(--interlineado);
+}
+
+img,
+picture,
+svg {
+  display: block;   /* Quita el hueco fantasma que dejan debajo las imágenes en línea */
+  max-width: 100%;  /* Nunca más anchas que su contenedor: clave para el móvil */
+  height: auto;     /* Mantienen la proporción */
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  font-weight: 400;
+  line-height: var(--interlineado-titulos);
+  text-wrap: balance; /* Reparte las líneas de los títulos de forma equilibrada */
+}
+
+p {
+  text-wrap: pretty; /* Evita que quede una palabra sola en la última línea */
+}
