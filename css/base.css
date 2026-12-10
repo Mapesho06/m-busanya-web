@@ -1,0 +1,57 @@
+/* ==========================================================================
+   base.css: fuentes, reset y estilos generales de toda la página.
+   Los estilos de cada sección van en secciones.css.
+   ========================================================================== */
+/* --- ¿Qué es format("woff2")? ---
+   WOFF2 (Web Open Font Format 2) es el formato de fuentes pensado para la web.
+   Es una fuente normal (como un .ttf) pero comprimida: pesa en torno a un 30 %
+   menos que un .ttf, así que la página carga antes, algo que se nota en móviles
+   con datos o conexiones lentas.
+   Lo entienden todos los navegadores actuales, por eso no hace falta incluir
+   otros formatos antiguos (.woff, .ttf, .eot).
+   format("woff2") le avisa al navegador del tipo de archivo antes de
+   descargarlo: si no lo entendiera, lo saltaría y usaría la fuente de reserva
+   definida en tokens.css (Georgia, system-ui…). */
+
+/* --- Fuentes autoalojadas ---
+   @font-face le dice al navegador: "cuando pida la fuente X, con este grosor y este estilo, búscala en este archivo". 
+   Hay que poner una regla por cada archivo de fonts/.
+
+   font-display: swap muestra la fuente del sistema mientras carga la nuestra,
+   así el texto nunca se queda invisible. */
+   
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-variable.woff2") format("woff2");
+  font-weight: 400 600; /* Fuente variable: un solo archivo sirve para todo el rango */
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
