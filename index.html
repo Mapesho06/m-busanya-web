@@ -70,7 +70,68 @@
 
         <!-- id="contenido" es el destino del enlace "Saltar al contenido" -->
         <main id="contenido">
-            <!-- Las secciones llegan en el Paso 5b -->
+            <!--  Primeras secciones - PORTADA -->
+            <!-- aria-labelledby une la sección con su título: el lector anuncia
+         "región: ¿Nos vemos y procesamos?" y se puede saltar entre regiones -->
+            <section class="portada" aria-labelledby="portada-titulo">
+                <!-- picture ofrece dos formatos: el navegador coge el primero que entiende
+           (webp, más ligero) y, si no puede, usa el png del <img> -->
+                <picture class="portada__logo">
+                    <source srcset="/img/logo-maria.webp" type="image/webp">
+                    <!-- width y height reservan el hueco antes de que cargue la imagen:
+             así la página no "salta" mientras carga.
+             alt describe la imagen para quien no la ve -->
+                    <img src="/img/logo-maria.png" width="346" height="360"
+                        alt="Logotipo de Maria Busanya Vilar: una letra M dentro de un círculo mitad negro, mitad blanco">
+                </picture>
+                <p class="portada__nombre">Maria Busanya Vilar</p>
+                <p class="portada__rotulo">Facilitadora y acompañante de procesos personales</p>
+                <!-- Solo hay un h1 por página: el título principal -->
+                <h1 id="portada-titulo" class="portada__titulo">¿Nos vemos y procesamos?</h1>
+                <p class="portada__subtitulo">Un tiempo para sentirte, descubrirte y ampliar la conciencia de todo lo
+                    que eres.</p>
+                <!-- Es un enlace (lleva a otra web), aunque parezca un botón: por eso <a> y no <button>.
+           El texto oculto avisa a quien usa lector de que sale de la web -->
+                <a class="boton" href="https://calendly.com/mariabusanya/ens-veiem-i-processem">
+                    Reserva tu sesión<span class="solo-lectores"> (se abre Calendly)</span>
+                </a>
+            </section>
+
+            <!-- QUÉ ES LA FACILITACIÓN DE PROCESOS -->
+            <!-- id="que-es" es el destino del enlace del menú "Facilitación de procesos" -->
+            <section id="que-es" class="que-es" aria-labelledby="que-es-titulo">
+                <h2 id="que-es-titulo">¿Qué es la facilitación de procesos?</h2>
+                <p>Es un espacio para parar y mirar con curiosidad lo que nos ocurre dentro.</p>
+                <p>Sentirnos, respirar el cuerpo y permitirnos habitar aquellas partes de nosotras que permanecen por
+                    descubrir.</p>
+                <p>Acompaño desde el Trabajo de Procesos, una mirada que nos invita a escuchar nuestra experiencia y
+                    acceder a saberes que aún no han encontrado palabras.</p>
+                <!-- blockquote: una cita destacada. El lector la anuncia como "cita" -->
+                <!-- figure agrupa la cita y su autoría; figcaption es el "pie" que la acompaña.
+                Así el lector de pantalla entiende que la autoría pertenece a esa cita -->
+                <figure class="que-es__cita">
+                    <blockquote>
+                        <p>«A menudo, el cuerpo ya sabe lo que la mente todavía no nombra.»</p>
+                    </blockquote>
+                    <figcaption>Inspirada en los estudios del neurocientífico Antonio Damasio</figcaption>
+                </figure>
+            </section>
+
+            <!-- QUÉ PODEMOS EXPLORAR JUNTAS ==================================== -->
+            <!-- RETO: escribe tú esta sección siguiendo el modelo de la anterior.
+         - Clase de la sección: explorar
+         - No necesita id (no hay enlace en el menú que lleve aquí)
+         - Título h2: ¿Qué podemos explorar juntas?
+         - Párrafo 1: No necesitas tener un problema ni saber exactamente qué quieres trabajar. Podemos empezar por aquello que está presente en ti.
+         - Párrafo 2: Puede ser una emoción, un dilema, un conflicto, una relación, una decisión, un sueño, una sensación corporal o algo que despierta tu curiosidad.
+         Que no se te olvide unir la sección con su título. -->
+            <section class="explorar" aria-labelledby="explorar-titulo">
+                <h2 id="explorar-titulo">¿Qué podemos explorar juntas?</h2>
+                <p>No necesitas tener un problema ni saber exactamente qué quieres trabajar. Podemos empezar por aquello
+                    que está presente en ti.</p>
+                <p>Puede ser una emoción, un dilema, un conflicto, una relación, una decisión, un sueño, una sensación
+                    corporal o algo que despierta tu curiosidad.</p>
+            </section>
         </main>
     </body>
 
