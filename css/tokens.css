@@ -36,7 +36,7 @@
   --texto-sobre-calido: var(--color-tinta-intensa); /* 10,3:1 sobre ámbar */
   --titulo-acento: var(--color-canela); /* Solo títulos grandes (3,7:1) */
   --linea-separadora: var(
-    --color-arena
+    --color-canela
   ); /* Líneas que separan zonas (cabecera / portada) */
 
   /* --- Tipografía --- */

@@ -13,10 +13,10 @@
   align-items: center; /* Centrado en vertical */
   gap: var(--espacio-m); /* Espacio entre los dos menús */
   padding: var(--espacio-m) 5%;
-  background-color: var(--fondo-destacado);
-  color: var(--texto-sobre-destacado);
+  background-color: var(--fondo-pagina); /* Arena, como el final de la página */
+  color: var(--texto); /* Texto oscuro: contraste 16:1 */
+  border-bottom: 1px solid var(--linea-separadora); /* Canela: sobre arena sí se ve */
   font-size: var(--texto-s);
-  border-bottom: 1px solid var(--linea-separadora); /* Separa el menú de la portada: el sol "nace" en la línea */
 }
 
 /* Quitamos los puntos de lista y el sangrado: los menús son listas
@@ -45,6 +45,12 @@
 
 .cabecera a:hover {
   text-decoration: underline; /* Al pasar el ratón se subraya */
+}
+
+/* El contorno ámbar del foco no se ve sobre arena:
+   dentro de la cabecera lo pintamos canela oscuro (más de 3:1) */
+.cabecera a:focus-visible {
+  outline-color: var(--enlace);
 }
 
 /* Selector de atributo: marca en negrita el idioma de la página actual.
@@ -110,8 +116,12 @@
 
 /* Círculo blanco detrás del logo, como en el diseño */
 .portada__logo {
-  width: 11.5rem; /* 184px */
-  padding: 0.75rem;
+  /* 3/4 del tamaño anterior (11.5rem = 184px → 138px).
+     calc() hace la cuenta por nosotras y deja claro de dónde sale el número */
+  width: calc(11.5rem * 0.75);
+  padding: calc(
+    0.75rem * 0.75
+  ); /* El aro blanco también se reduce, para mantener la proporción */
   background-color: var(--color-blanco);
   border-radius: 50%; /* 50 % de redondeo = círculo */
 }
