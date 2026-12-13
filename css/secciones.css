@@ -167,10 +167,10 @@
 .explorar {
   display: flex;
   flex-direction: column;
-  align-items: center;          /* Centra las cajas */
-  gap: var(--espacio-m);        /* Espacio entre título y párrafos */
+  align-items: center; /* Centra las cajas */
+  gap: var(--espacio-m); /* Espacio entre título y párrafos */
   padding: var(--espacio-seccion) 5%;
-  text-align: center;           /* Centra el texto; lo heredan los hijos */
+  text-align: center; /* Centra el texto; lo heredan los hijos */
 }
 
 .explorar h2 {
@@ -222,4 +222,129 @@
   flex-direction: column;
   gap: var(--espacio-s); /* Espacio entre párrafos */
   max-width: var(--ancho-texto);
+}
+
+/* --- Sesiones individuales --- */
+.sesiones {
+  display: flex;
+  justify-content: center;
+  padding: 0 5% var(--espacio-seccion); /* Sin relleno arriba: "Sobre mí" ya deja aire */
+}
+
+/* La tarjeta lavanda */
+.sesiones__tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espacio-m);
+  width: 100%;
+  max-width: var(--ancho-contenido);
+  padding: var(--espacio-xl) var(--espacio-l);
+  background-color: var(--fondo-destacado);
+  color: var(--texto-sobre-destacado);
+  border: 2px solid var(--titulo-acento);
+  border-radius: var(--radio-tarjeta);
+  text-align: center;
+}
+
+.sesiones__tarjeta h2 {
+  font-size: var(--titulo-s);
+}
+
+/* Los datos en fila; si no caben, bajan de línea */
+.sesiones__datos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--espacio-xs) var(--espacio-m); /* fila columna */
+  padding: 0;
+  list-style: none;
+  font-size: var(--texto-l);
+}
+
+/* Selector "li + li": cada li que va DESPUÉS de otro li (todos menos el primero).
+   ::before crea un elemento decorativo antes de su contenido: el punto canela.
+   El texto tras la barra ( / "" ) es el texto alternativo: vacío = el lector
+   de pantalla no dice "punto negro" entre los datos */
+.sesiones__datos li + li::before {
+  content: '●' / '';
+  margin-right: var(--espacio-m);
+  color: var(--titulo-acento);
+}
+
+.sesiones__lema {
+  color: var(--color-crema);
+  font-size: var(--texto-s);
+}
+
+/* --- Red SUTURA --- */
+.sutura {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--espacio-l);
+  max-width: var(--ancho-contenido);
+  margin-inline: auto; /* Centra la sección: margen automático a izquierda y derecha */
+  padding: 0 5% var(--espacio-seccion);
+}
+
+/* flex: 0 0 8rem = no crece, no encoge, mide 8rem (128px) */
+.sutura__logo {
+  flex: 0 0 8rem;
+}
+
+.sutura__logo img {
+  border-radius: 50%;
+}
+
+/* flex: 1 1 20rem = ocupa el espacio que sobre, pero si baja de 20rem
+   salta debajo del logo (así se adapta al móvil sin media query) */
+.sutura__texto {
+  display: flex;
+  flex: 1 1 20rem;
+  flex-direction: column;
+  align-items: flex-start; /* Que el enlace no se estire a todo el ancho */
+  gap: var(--espacio-xs);
+}
+
+.sutura__rotulo {
+  color: var(--texto-suave);
+  font-size: var(--texto-s);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.sutura h2 {
+  font-size: var(--titulo-s);
+}
+
+.sutura a {
+  font-weight: 700;
+}
+
+/* --- Pie --- */
+.pie {
+  display: flex;
+  flex-wrap: wrap; /* Si no caben en fila, uno debajo del otro */
+  justify-content: space-between; /* Todo el espacio libre va ENTRE los hijos: uno a cada lado */
+  gap: var(--espacio-s);
+  padding: var(--espacio-l) 5%;
+  border-top: 1px solid var(--texto);
+  color: var(--texto-suave);
+  font-size: var(--texto-s);
+}
+
+.pie a {
+  color: var(--texto);
+  font-weight: 700;
+}
+
+/* --- Ajustes para móvil ---
+   @media aplica estas reglas solo si la pantalla mide 30em (480px) o menos.
+   Casi todo ya se adapta solo (flex-wrap, clamp…); aquí solo afinamos */
+@media (max-width: 30em) {
+  .sesiones__tarjeta {
+    padding: var(--espacio-l) var(--espacio-m); /* Menos relleno: más sitio para el texto */
+  }
 }
