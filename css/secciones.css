@@ -163,23 +163,13 @@
   font-style: italic;
 }
 
-/* --- Explorar --- */
-.explorar {
+/* --- Explorar (ahora vive DENTRO de .que-es) --- */
+.que-es__explorar {
   display: flex;
-  flex-direction: column;
-  align-items: center; /* Centra las cajas */
-  gap: var(--espacio-m); /* Espacio entre título y párrafos */
-  padding: var(--espacio-seccion) 5%;
-  text-align: center; /* Centra el texto; lo heredan los hijos */
-}
-
-.explorar h2 {
-  color: var(--titulo-acento);
-  font-size: var(--titulo-m);
-}
-
-.explorar p {
-  max-width: var(--ancho-texto);
+  flex-direction: column; /* Título y párrafos uno debajo de otro */
+  align-items: center; /* Centrados, como el resto del bloque */
+  gap: var(--espacio-m); /* Aire entre título y párrafos */
+  margin-top: var(--espacio-l); /* Separa este subapartado de la cita */
 }
 
 /* --- Sobre mí --- */
@@ -188,7 +178,7 @@
   flex-direction: column;
   align-items: center;
   gap: var(--espacio-l);
-  padding: 0 5% var(--espacio-seccion); /* Sin relleno arriba: "Explorar" ya deja aire */
+  padding: var(--espacio-seccion) 5%; /* Ahora sí necesita relleno arriba */
 }
 
 /* El "marco" circular de la foto */

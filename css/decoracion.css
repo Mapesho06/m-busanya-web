@@ -1,0 +1,7 @@
+/* =====================================================================
+   decoracion.css
+   Adornos visuales: sol, colinas, margaritas, brillos y franjas.
+   Va aparte de secciones.css porque es "piel", no estructura:
+   si quitamos este archivo, la web sigue funcionando y se lee bien.
+   Se enlaza el ÚLTIMO para poder "pisar" estilos de secciones.css.
+   ===================================================================== */
