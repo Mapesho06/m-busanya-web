@@ -116,6 +116,58 @@
   background: url('/img/margarita-crema.svg') center / contain no-repeat;
 }
 
+/* ---------------------------------------------------------------------
+   QUÉ ES · brillo central y franja lavanda
+   --------------------------------------------------------------------- */
+.que-es {
+  /* Brillo dorado: un óvalo (50% de ancho, 40% de alto) centrado detrás de la cita.
+     De dorado claro translúcido → transparente, sobre el ámbar de siempre.
+     Ojo: "background" (abreviado) borra el background-color anterior,
+     por eso repetimos el color de fondo al final de la línea */
+  background: radial-gradient(
+      50% 40% at 50% 45%,
+      rgb(255 213 138 / 0.7),
+      transparent 100%
+    )
+    var(--fondo-calido);
+  /* Franja lavanda fina: cierra el bloque y lo separa de "Sobre mí" */
+  border-bottom: 0.75rem solid var(--fondo-destacado);
+}
+
+/* ---------------------------------------------------------------------
+   SESIONES · círculo canela que asoma en la tarjeta
+   --------------------------------------------------------------------- */
+.sesiones__tarjeta {
+  position: relative; /* Referencia para colocar el círculo */
+  overflow: hidden; /* Recorta la parte del círculo que sale de la tarjeta */
+  isolation: isolate; /* El z-index:-1 queda dentro de la tarjeta, detrás del texto */
+}
+
+.sesiones__tarjeta::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 22rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  left: -8rem; /* Asoma por la esquina de abajo a la izquierda */
+  bottom: -12rem;
+  background-color: rgb(190 110 70 / 0.35); /* Canela translúcido */
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------------
+   SOBRE MÍ · doble aro en la foto
+   --------------------------------------------------------------------- */
+/* box-shadow con varias sombras SIN difuminado = anillos sólidos.
+   1.º anillo: arena de 0.75rem (el "hueco").  2.º: canela de 2px por fuera.
+   No ocupan espacio en la página, así que no mueven nada */
+.sobre-mi__foto {
+  box-shadow:
+    0 0 0 0.75rem var(--fondo-pagina),
+    0 0 0 calc(0.75rem + 2px) var(--linea-separadora);
+}
+
 /* En móvil el botón quedaría encima de las colinas: le damos más aire abajo */
 @media (max-width: 30em) {
   .portada {
