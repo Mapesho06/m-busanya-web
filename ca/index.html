@@ -1,0 +1,222 @@
+<!doctype html>
+<!-- Versión en CATALÁN de la página. Tiene la misma estructura que /index.html:
+     si cambias algo allí (HTML, clases, enlaces), cámbialo también aquí. -->
+<html lang="ca">
+
+    <head>
+        <meta charset="utf-8">
+        <!-- Hace que el móvil use su ancho real en vez de simular una pantalla de escritorio -->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Maria Busanya Vilar · Facilitació de processos</title>
+        <meta name="description"
+            content="Sessions individuals de facilitació de processos amb la Maria Busanya Vilar, en línia o presencials a Barcelona. Un temps per sentir-te, descobrir-te i ampliar la consciència de tot el que ets.">
+
+        <!-- Avisa a buscadores de que existe la misma página en catalán -->
+        <link rel="alternate" hreflang="es" href="/">
+        <link rel="alternate" hreflang="ca" href="/ca/">
+
+        <!-- Vista previa al compartir el enlace por WhatsApp o redes (Open Graph) -->
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="ca_ES">
+        <meta property="og:title" content="Maria Busanya Vilar · Facilitació de processos">
+        <meta property="og:description" content="Ens veiem i processem? Sessions individuals, en línia o presencials.">
+        <meta property="og:image" content="/img/logo-maria.png">
+
+        <!-- Iconos de la pestaña y del móvil -->
+        <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+        <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+        <!-- Precarga de las dos fuentes principales: llegan antes y el texto no "salta" -->
+        <link rel="preload" href="/fonts/fraunces-variable.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+
+        <!-- El orden importa: primero los tokens (las variables), después la base -->
+        <link rel="stylesheet" href="/css/tokens.css">
+        <link rel="stylesheet" href="/css/base.css">
+        <link rel="stylesheet" href="/css/secciones.css">
+    </head>
+
+    <body>
+        <!-- Primer elemento al tabular: permite saltarse el menú -->
+        <a class="saltar-contenido" href="#contenido">Salta al contingut</a>
+
+        <header class="cabecera">
+            <!-- aria-label distingue los dos nav: el lector dice "navegación Principal" -->
+            <nav class="menu" aria-label="Principal">
+                <ul class="menu__lista">
+                    <li><a href="#sobre-mi">Sobre mi</a></li>
+                    <li><a href="#que-es">Facilitació de processos</a></li>
+                    <li><a href="#sesiones">Sessions</a></li>
+                </ul>
+            </nav>
+
+            <!-- Selector de idioma: enlaces normales entre las dos versiones -->
+            <nav class="idiomas" aria-label="Idioma">
+                <ul class="idiomas__lista">
+                    <!-- aria-current="page" anuncia "página actual" en el idioma en el que estás.
+             "ES" se ve; "Castellano" solo lo oye el lector de pantalla.
+             aria-hidden="true" hace lo contrario: se ve, pero el lector se lo salta -->
+                    <li>
+                        <a href="/" lang="es" hreflang="es">
+                            <span aria-hidden="true">ES</span><span class="solo-lectores">Castellano</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/ca/" lang="ca" hreflang="ca" aria-current="page">
+                            <span aria-hidden="true">CA</span><span class="solo-lectores">Català</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- id="contenido" es el destino del enlace "Saltar al contenido" -->
+        <main id="contenido">
+            <!--  Primeras secciones - PORTADA -->
+            <!-- aria-labelledby une la sección con su título: el lector anuncia
+         "región: ¿Nos vemos y procesamos?" y se puede saltar entre regiones -->
+            <section class="portada" aria-labelledby="portada-titulo">
+                <!-- picture ofrece dos formatos: el navegador coge el primero que entiende
+           (webp, más ligero) y, si no puede, usa el png del <img> -->
+                <picture class="portada__logo">
+                    <source srcset="/img/logo-maria.webp" type="image/webp">
+                    <!-- width y height reservan el hueco antes de que cargue la imagen:
+             así la página no "salta" mientras carga.
+             alt describe la imagen para quien no la ve -->
+                    <img src="/img/logo-maria.png" width="346" height="360"
+                        alt="Logotip de Maria Busanya Vilar: una lletra M dins d'un cercle meitat negre, meitat blanc">
+                </picture>
+                <p class="portada__nombre">Maria Busanya Vilar</p>
+                <p class="portada__rotulo">Facilitadora i acompanyant de processos personals</p>
+                <!-- Solo hay un h1 por página: el título principal -->
+                <h1 id="portada-titulo" class="portada__titulo">Ens veiem i processem?</h1>
+                <p class="portada__subtitulo">Un temps per sentir-te, descobrir-te i ampliar la consciència de tot el
+                    que ets.</p>
+                <!-- Es un enlace (lleva a otra web), aunque parezca un botón: por eso <a> y no <button>.
+           El texto oculto avisa a quien usa lector de que sale de la web -->
+                <!-- El span .solo-lectores no se ve en pantalla, pero el lector de pantalla
+            lo lee: avisa de que el enlace lleva a otra web (Calendly).
+            Quien ve la pantalla lo deduce; quien no la ve, necesita que se lo digan
+            para no desorientarse al salir de la página de María. -->
+                <a class="boton" href="https://calendly.com/mariabusanya/ens-veiem-i-processem">
+                    Reserva la teva sessió<span class="solo-lectores"> (s'obre Calendly)</span>
+                </a>
+            </section>
+
+            <!-- QUÉ ES LA FACILITACIÓN DE PROCESOS -->
+
+            <!-- id="que-es" es el destino del enlace del menú "Facilitación de procesos" -->
+            <section id="que-es" class="que-es" aria-labelledby="que-es-titulo">
+                <h2 id="que-es-titulo">Què és la facilitació de processos?</h2>
+                <p>És un espai per aturar-nos i mirar amb curiositat allò que ens passa per dins.</p>
+                <p>Sentir-nos, respirar el cos i permetre'ns habitar aquelles parts de nosaltres que encara ens queden
+                    per descobrir.</p>
+                <p>Acompanyo des del Treball de Processos, una mirada que ens convida a escoltar la nostra experiència i
+                    accedir a sabers que encara no han trobat paraules.</p>
+                <!-- blockquote: una cita destacada. El lector la anuncia como "cita" -->
+                <!-- figure agrupa la cita y su autoría; figcaption es el "pie" que la acompaña.
+                Así el lector de pantalla entiende que la autoría pertenece a esa cita -->
+                <figure class="que-es__cita">
+                    <blockquote>
+                        <p>«Sovint, el cos ja sap allò que la ment encara no anomena.»</p>
+                    </blockquote>
+                    <figcaption>Inspirada en els estudis del neurocientífic Antonio Damasio</figcaption>
+                </figure>
+            </section>
+
+            <!-- QUÉ PODEMOS EXPLORAR JUNTAS -->
+
+            <section class="explorar" aria-labelledby="explorar-titulo">
+                <h2 id="explorar-titulo">Què podem explorar juntes?</h2>
+                <p>No necessites tenir un problema ni saber exactament què vols treballar. Podem començar per allò que
+                    és present en tu.</p>
+                <p>Pot ser una emoció, un dilema, un conflicte, una relació, una decisió, un somni, una sensació
+                    corporal o alguna cosa que desperta la teva curiositat.</p>
+            </section>
+
+            <!-- SOBRE MÍ -->
+
+            <!-- id="sobre-mi" es el destino del enlace "Sobre mí" del menú -->
+            <section id="sobre-mi" class="sobre-mi" aria-labelledby="sobre-mi-titulo">
+                <!-- Foto de María: webp (ligera) y jpg como alternativa.
+           width y height = tamaño real del archivo (600 x 800): reservan el
+           hueco para que la página no salte mientras carga.
+           loading="lazy": la foto no se descarga hasta que la persona baja
+           cerca de ella; la portada carga antes.
+           alt: describe lo que se ve, como se lo contarías a alguien por
+           teléfono. CAMBIA el texto por lo que de verdad se vea en la foto. -->
+                <picture class="sobre-mi__foto">
+                    <source srcset="/img/foto-maria.webp" type="image/webp">
+                    <img src="/img/foto-maria.jpg" width="600" height="800" loading="lazy"
+                        alt="Maria Busanya somrient, amb els cabells arrissats deixats anar i una brusa de puntes blava, a l'aire lliure sobre un fons de gespa i arbres">
+                </picture>
+                <h2 id="sobre-mi-titulo">Hola, soc la Maria</h2>
+                <!-- Agrupamos los párrafos en un div solo para poder darles estilo juntos
+           (ancho máximo de lectura). div no tiene significado: es una "caja" -->
+                <div class="sobre-mi__texto">
+                    <p>Soc una persona curiosa per la vida, per la complexitat humana i per les diferents maneres de
+                        ser, sentir i habitar el món.</p>
+                    <p>El meu recorregut professional neix de la intervenció social i comunitària, la cooperació
+                        internacional i la mediació, i continua desenvolupant-se a través del Treball de Processos.</p>
+                    <p>M'apassiona explorar l'univers emocional, la saviesa del cos, els conflictes, les dinàmiques de
+                        poder i allò que roman als marges de la nostra consciència.</p>
+                    <p>Acompanyo des de l'obertura a allò desconegut, la cura i la confiança en els teus propis
+                        recursos, amb una mirada feminista, interseccional i anticolonial.</p>
+                </div>
+            </section>
+
+            <!-- SESIONES INDIVIDUALES -->
+            <section id="sesiones" class="sesiones" aria-labelledby="sesiones-titulo">
+                <!-- La tarjeta lavanda del diseño: un div para poder darle fondo y bordes redondeados -->
+                <div class="sesiones__tarjeta">
+                    <h2 id="sesiones-titulo">Sessions individuals</h2>
+                    <!-- Lista de verdad (ul) y no texto con puntos: el lector anuncia
+             "lista, 3 elementos" y la persona sabe cuántos datos vienen -->
+                    <ul class="sesiones__datos">
+                        <li>50 minuts</li>
+                        <li>En línia o presencial</li>
+                        <li>15 € per sessió</li>
+                        <li><strong>La primera sessió és gratuïta!</strong></li>
+                    </ul>
+                    <a class="boton" href="https://calendly.com/mariabusanya/ens-veiem-i-processem">
+                        Tria la teva sessió<span class="solo-lectores"> (s'obre Calendly)</span>
+                    </a>
+                    <p class="sesiones__lema">Sense presses, arriba la sorpresa i, sense judicis, ens envolta
+                        l'essència.
+                    </p>
+                </div>
+            </section>
+
+            <!-- RED SUTURA -->
+            <section class="sutura" aria-labelledby="sutura-titulo">
+                <picture class="sutura__logo">
+                    <source srcset="/img/logo-sutura.webp" type="image/webp">
+                    <img src="/img/logo-sutura.jpg" width="254" height="256"
+                        alt="Logotip de SUTURA: branques verdes i taronges entrellaçades en un nus">
+                </picture>
+                <div class="sutura__texto">
+                    <!-- El rótulo pequeño va ANTES del título en pantalla, pero es un p:
+             no es un título, solo una etiqueta decorativa -->
+                    <p class="sutura__rotulo">Part de la xarxa</p>
+                    <h2 id="sutura-titulo">SUTURA</h2>
+                    <p>Acompanyo com a part de SUTURA, una xarxa de dones professionals que acompanya persones, grups i
+                        organitzacions a Barcelona, des del «fer amb» i no del «fer per».</p>
+                    <!-- Texto de enlace descriptivo: "Conoce SUTURA" se entiende solo.
+             Evitamos "pincha aquí", que fuera de contexto no dice nada -->
+                    <a href="https://sutura-web.netlify.app/">Coneix SUTURA</a>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- PIE: fuera de main, porque no es el contenido principal sino información
+       que se repetiría en cualquier página -->
+        <footer class="pie">
+            <p>© 2026 Maria Busanya Vilar</p>
+            <p>Forma part de la xarxa <a href="https://sutura-web.netlify.app/">SUTURA</a></p>
+        </footer>
+
+
+    </body>
+
+</html>
