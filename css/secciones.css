@@ -121,4 +121,105 @@
   font-size: var(--texto-l);
 }
 
+/* --- Qué es la facilitación de procesos (sección ámbar) --- */
+.que-es {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espacio-m);
+  padding: var(--espacio-seccion) 5%;
+  background-color: var(--fondo-calido);
+  color: var(--texto-sobre-calido);
+  text-align: center;
+}
 
+/* Selector descendiente: los h2 que están DENTRO de .que-es */
+.que-es h2 {
+  font-size: var(--titulo-m);
+}
+
+.que-es p {
+  max-width: 36em;
+}
+
+/* La cita: el figure trae márgenes por defecto del navegador; el reset
+   ya los quitó, así que solo añadimos un poco de aire arriba */
+.que-es__cita {
+  max-width: 22em;
+  margin-top: var(--espacio-s);
+}
+
+.que-es__cita blockquote p {
+  font-family: var(--fuente-titulos);
+  font-size: var(--cita);
+  font-style: italic;
+  line-height: 1.35;
+}
+
+/* La autoría, más pequeña y en cursiva, como dijimos */
+.que-es__cita figcaption {
+  margin-top: var(--espacio-xs);
+  font-size: var(--texto-s);
+  font-style: italic;
+}
+
+/* --- Explorar --- */
+.explorar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;          /* Centra las cajas */
+  gap: var(--espacio-m);        /* Espacio entre título y párrafos */
+  padding: var(--espacio-seccion) 5%;
+  text-align: center;           /* Centra el texto; lo heredan los hijos */
+}
+
+.explorar h2 {
+  color: var(--titulo-acento);
+  font-size: var(--titulo-m);
+}
+
+.explorar p {
+  max-width: var(--ancho-texto);
+}
+
+/* --- Sobre mí --- */
+.sobre-mi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espacio-l);
+  padding: var(--espacio-seccion) 5%;
+}
+
+/* El "marco" circular de la foto */
+.sobre-mi__foto {
+  width: 17.5rem; /* 280px */
+  aspect-ratio: 1; /* Alto = ancho: un cuadrado… */
+  border-radius: 50%; /* …que se convierte en círculo */
+  border: 6px solid var(--titulo-acento);
+  overflow: hidden; /* Recorta lo que sobresale del círculo */
+}
+
+/* La foto mide 600 × 800 (vertical) y el marco es cuadrado.
+   object-fit: cover la escala para llenar el marco sin deformarse,
+   recortando lo que sobra. object-position elige qué parte se ve:
+   50 % = centrada en horizontal, 25 % = más hacia arriba, donde está la cara */
+.sobre-mi__foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+
+.sobre-mi h2 {
+  color: var(--titulo-acento);
+  font-size: var(--titulo-m);
+  text-align: center;
+}
+
+.sobre-mi__texto {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-s); /* Espacio entre párrafos */
+  max-width: var(--ancho-texto);
+}
