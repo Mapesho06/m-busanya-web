@@ -548,4 +548,17 @@ section.sesiones {
   .cabecera .cabecera__logo {
     display: none;
   }
+  
+  /* Móviles pequeños (≤ 384px, p. ej. 360px): el menú no cabía en una línea.
+   Letra un pelín menor y menos hueco entre opciones */
+  @media (max-width: 24em) {
+    .cabecera {
+      font-size: 0.8125rem; /* 13px */
+      padding-inline: 2%; /* padding-inline = solo izquierda y derecha */
+    }
+
+    .menu__lista {
+      gap: var(--espacio-xs) 0.625rem; /* fila  columna */
+    }
+  }
 }
