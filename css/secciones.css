@@ -172,6 +172,11 @@
   margin-top: var(--espacio-l); /* Separa este subapartado de la cita */
 }
 
+/* El título de "Explorar", un poco más pequeño que el h2 del bloque */
+.que-es__explorar h3 {
+  font-size: var(--titulo-s);
+}
+
 /* --- Sobre mí --- */
 .sobre-mi {
   display: flex;
@@ -360,5 +365,23 @@
   /* En columna, flex-basis mediría el alto: lo devolvemos a su valor normal */
   .sesiones__datos li:last-child {
     flex-basis: auto;
+  }
+
+  /* Cabecera compacta en móvil: el menú ocupaba 3 líneas */
+  .cabecera {
+    gap: var(--espacio-xs); /* Menos hueco entre menú e idiomas */
+    padding: var(--espacio-s) 3%; /* Menos relleno arriba/abajo y a los lados */
+    font-size: 0.875rem; /* 14px: algo más pequeña, pero legible */
+  }
+
+  .menu__lista {
+    gap: var(--espacio-xs) var(--espacio-s); /* fila  columna: poco hueco vertical, algo más horizontal */
+  }
+
+  /* Zona de toque más alta: con letra pequeña, el dedo necesita
+     al menos 24px de alto para acertar (pauta de accesibilidad WCAG 2.5.8) */
+  .cabecera a {
+    display: inline-block; /* Para que el padding vertical cuente */
+    padding-block: 0.25rem; /* 4px arriba y abajo */
   }
 }
