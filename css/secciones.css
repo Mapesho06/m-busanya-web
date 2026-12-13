@@ -56,6 +56,20 @@
   outline-color: var(--enlace);
 }
 
+/* Logo pequeño de la cabecera: enlace a Inicio */
+.cabecera__logo {
+  display: inline-flex;
+  margin-right: auto; /* Ocupa todo el hueco libre a su derecha: empuja el menú al otro lado */
+}
+
+.cabecera__logo img {
+  width: 2.5rem; /* 40px */
+  height: 2.5rem;
+  padding: 2px; /* Pequeño aro blanco alrededor */
+  background-color: var(--color-blanco);
+  border: 1px solid var(--linea-separadora); /* Aro canela, como la foto y los botones */
+  border-radius: 50%;
+}
 /* Escritorio (más de 30em): menú en mayúsculas y espaciado, como el rótulo de la portada.
    min-width = "a partir de este ancho"; en móvil no se aplica y no ocupa más */
 @media (min-width: 30.01em) {
@@ -64,6 +78,7 @@
     font-size: 0.8125rem; /* 13px: en mayúsculas la letra "pesa" más, la bajamos un poco */
     letter-spacing: 0.14em; /* Aire entre letras: más ancho y elegante */
     text-transform: uppercase; /* Mayúsculas solo visuales: el lector lee normal */
+    justify-content: flex-end; /* Menú a la derecha (el logo se queda a la izquierda) */
   }
 
   .menu__lista {
@@ -71,10 +86,17 @@
   }
 }
 
-/* Al saltar a una sección (#sobre-mi…), que el título no quede tapado
-   debajo del menú fijo: deja 5rem de margen arriba al llegar */
+/* Al saltar a una sección, que empiece justo DEBAJO del menú fijo
+   (la cabecera mide ~6.5rem en escritorio). El aire ya lo da el relleno de cada sección */
 section[id] {
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 5rem; /* 80px: algo MENOS que la cabecera (~89px), así no asoma la sección anterior */
+}
+
+/* Sesiones no tiene relleno arriba: le damos margen extra para que la tarjeta respire.
+   "section.sesiones" (etiqueta + clase) pesa igual que "section[id]" (etiqueta + atributo);
+   como va DESPUÉS, gana ella */
+section.sesiones {
+  scroll-margin-top: 8rem;
 }
 
 /* Selector de atributo: marca el idioma de la página actual.
@@ -286,7 +308,7 @@ section[id] {
 .sesiones {
   display: flex;
   justify-content: center;
-  padding: 0 5% var(--espacio-seccion); /* Sin relleno arriba: "Sobre mí" ya deja aire */
+  padding: 0 5% var(--espacio-xl); /* Antes var(--espacio-seccion): SUTURA sube y queda más cerca */
 }
 
 /* La tarjeta lavanda */
@@ -476,6 +498,14 @@ section[id] {
    @media aplica estas reglas solo si la pantalla mide 30em (480px) o menos.
    Casi todo ya se adapta solo (flex-wrap, clamp…); aquí solo afinamos */
 @media (max-width: 30em) {
+  /* Cabecera de móvil más baja: menos margen al saltar */
+  section[id] {
+    scroll-margin-top: 3.25rem; /* Algo menos que la cabecera de móvil (~3.5rem) */
+  }
+
+  section.sesiones {
+    scroll-margin-top: 5rem;
+  }
   .sesiones__tarjeta {
     padding: var(--espacio-l) var(--espacio-m); /* Menos relleno: más sitio para el texto */
   }
@@ -510,5 +540,12 @@ section[id] {
   .cabecera a {
     display: inline-block; /* Para que el padding vertical cuente */
     padding-block: 0.25rem; /* 4px arriba y abajo */
+  }
+
+  /* En móvil no cabe: "Inicio" ya está en el menú.
+     ".cabecera .cabecera__logo" (2 clases) pesa más que ".cabecera a" (clase + etiqueta),
+     así que este display: none gana */
+  .cabecera .cabecera__logo {
+    display: none;
   }
 }

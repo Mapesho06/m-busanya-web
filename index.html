@@ -41,6 +41,13 @@
         <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
         <header class="cabecera">
+            <!-- Logo pequeño que lleva a la portada (patrón habitual en webs).
+                 alt="Inicio" (ca: "Inici"): como la imagen es lo ÚNICO que hay dentro
+                 del enlace, su alt es el texto del enlace. Debe decir ADÓNDE lleva,
+                 no describir el dibujo. -->
+            <a class="cabecera__logo" href="#inicio">
+                <img src="/img/logo-maria.webp" alt="Inicio" width="40" height="40">
+            </a>
             <!-- aria-label distingue los dos nav: el lector dice "navegación Principal" -->
             <nav class="menu" aria-label="Principal">
                 <ul class="menu__lista">
@@ -76,7 +83,7 @@
             <!--  Primeras secciones - PORTADA -->
             <!-- aria-labelledby une la sección con su título: el lector anuncia
          "región: ¿Nos vemos y procesamos?" y se puede saltar entre regiones -->
-            <section class="portada" aria-labelledby="portada-titulo">
+            <section id="inicio" class="portada" aria-labelledby="portada-titulo">
                 <!-- picture ofrece dos formatos: el navegador coge el primero que entiende
            (webp, más ligero) y, si no puede, usa el png del <img> -->
                 <picture class="portada__logo">
