@@ -366,4 +366,9 @@
   .sesiones__datos li + li::before {
     content: none;
   }
+
+  /* En columna, flex-basis mediría el alto: lo devolvemos a su valor normal */
+  .sesiones__datos li:last-child {
+    flex-basis: auto;
+  }
 }
