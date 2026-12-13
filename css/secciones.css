@@ -16,6 +16,7 @@
   background-color: var(--fondo-destacado);
   color: var(--texto-sobre-destacado);
   font-size: var(--texto-s);
+  border-bottom: 1px solid var(--linea-separadora); /* Separa el menú de la portada: el sol "nace" en la línea */
 }
 
 /* Quitamos los puntos de lista y el sangrado: los menús son listas
