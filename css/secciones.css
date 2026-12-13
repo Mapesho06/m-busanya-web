@@ -416,7 +416,10 @@ section.sesiones {
 }
 
 .sutura__enlace:hover::after {
-  transform: translateX(4px); /* La flecha "empuja" hacia fuera */
+  transform: translate(
+    2px,
+    -2px
+  ); /* 2px a la derecha y 2px hacia arriba, hacia donde apunta */
 }
 
 .sutura__logo img {
