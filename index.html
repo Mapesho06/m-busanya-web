@@ -136,11 +136,18 @@
 
             <!-- id="sobre-mi" es el destino del enlace "Sobre mí" del menú -->
             <section id="sobre-mi" class="sobre-mi" aria-labelledby="sobre-mi-titulo">
-                <!-- PENDIENTE: cuando llegue la foto de María, este div se cambia por un
-           <picture> (webp + jpg) con un alt que la describa.
-           Mientras tanto es un círculo decorativo: aria-hidden="true" hace que
-           el lector de pantalla lo ignore, porque no aporta información -->
-                <div class="sobre-mi__foto sobre-mi__foto--pendiente" aria-hidden="true"></div>
+                <!-- Foto de María: webp (ligera) y jpg como alternativa.
+           width y height = tamaño real del archivo (600 x 800): reservan el
+           hueco para que la página no salte mientras carga.
+           loading="lazy": la foto no se descarga hasta que la persona baja
+           cerca de ella; la portada carga antes.
+           alt: describe lo que se ve, como se lo contarías a alguien por
+           teléfono. CAMBIA el texto por lo que de verdad se vea en la foto. -->
+                <picture class="sobre-mi__foto">
+                    <source srcset="/img/foto-maria.webp" type="image/webp">
+                    <img src="/img/foto-maria.jpg" width="600" height="800" loading="lazy"
+                        alt="Maria Busanya sonriendo, con el pelo recogido, sobre un fondo de plantas">
+                </picture>
                 <h2 id="sobre-mi-titulo">Hola, soy Maria</h2>
                 <!-- Agrupamos los párrafos en un div solo para poder darles estilo juntos
            (ancho máximo de lectura). div no tiene significado: es una "caja" -->
@@ -170,7 +177,7 @@
                         <li><strong>¡La primera sesión es gratuita!</strong></li>
                     </ul>
                     <a class="boton" href="https://calendly.com/mariabusanya/ens-veiem-i-processem">
-                        Elige tu sesión<span class="solo-lectores">(se abre Calendly)</span>
+                        Elige tu sesión<span class="solo-lectores"> (se abre Calendly)</span>
                     </a>
                     <p class="sesiones__lema">Sin prisas, sucede la sorpresa y, sin juicios, nos envuelve la esencia.
                     </p>
