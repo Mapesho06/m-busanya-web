@@ -1,0 +1,176 @@
+/* =====================================================================
+   decoracion.css
+   Adornos visuales: sol, colinas, margaritas, brillos y franjas.
+   Va aparte de secciones.css porque es "piel", no estructura:
+   si quitamos este archivo, la web sigue funcionando y se lee bien.
+   Se enlaza el ÚLTIMO para poder "pisar" estilos de secciones.css.
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   PORTADA · Atardecer orgánico
+   --------------------------------------------------------------------- */
+
+/* La portada es el "lienzo" donde colocamos el sol y las colinas */
+.portada {
+  position: relative; /* Los adornos se colocan tomando la portada como referencia */
+  overflow: hidden; /* Recorta lo que sobresale (el sol), así no hay scroll lateral */
+  isolation: isolate; /* Crea una "capa" propia: z-index:-1 queda detrás del texto,
+                          pero DENTRO de la portada (no se esconde detrás del fondo) */
+}
+
+/* Lo común a los dos adornos */
+.portada::before,
+.portada::after {
+  content: ''; /* Sin content, el pseudoelemento no existe */
+  position: absolute; /* Se saca del flujo: no empuja al texto */
+  z-index: -1; /* Detrás del texto y del botón */
+  pointer-events: none; /* Los clics lo atraviesan (no tapa el botón) */
+}
+
+/* EL SOL: un círculo con degradado radial, medio fuera de la esquina */
+.portada::after {
+  width: 24rem;
+  aspect-ratio: 1; /* Alto = ancho: un cuadrado… */
+  border-radius: 50%; /* …que se convierte en círculo */
+  top: -8rem; /* Negativo: asoma por arriba… */
+  right: -8rem; /* …y por la derecha, como un sol que se pone */
+  /* radial-gradient: el color sale de un punto y se abre en círculos.
+     "at 40% 60%" = el centro de luz, algo abajo a la izquierda (mira hacia la página).
+     Los % de cada color dicen dónde empieza: dorado claro → ámbar → canela → transparente */
+  background: radial-gradient(
+    circle at 40% 60%,
+    #ffd58a 0%,
+    #f7b149 30%,
+    #be6e46 70%,
+    rgb(190 110 70 / 0) 100%
+  ); /* Canela con opacidad 0 = se desvanece suave */
+  opacity: 0.8; /* Un poco translúcido para que no "grite" */
+}
+
+/* LAS COLINAS: una franja al pie con tres "medios círculos" superpuestos */
+.portada::before {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 17rem; /* Alto de sobra: en la parte 3 aquí irán también las margaritas */
+  /* Varias capas de fondo separadas por comas: la PRIMERA queda ENCIMA.
+     Cada colina es un radial-gradient con borde duro:
+     color sólido hasta el 60% y transparente desde el 61% → un óvalo nítido.
+     "60% 9rem at 15% 100%" = ancho 60%, alto 9rem, centrado abajo a la izquierda */
+  background:
+    /* El ramo: posición 3% 100% (abajo a la izquierda, lejos del sol).
+       Tamaño fluido: mínimo 15rem, ideal 36% del ancho de pantalla, máximo 30rem.
+       auto = el alto se calcula solo para no deformarlo */
+    url('/img/ramo-margaritas.svg') 3% 100% / clamp(15rem, 36vw, 30rem) auto
+      no-repeat,
+    radial-gradient(
+      60% 9rem at 15% 100%,
+      rgb(190 110 70 / 0.45) 60%,
+      transparent 61%
+    ),
+    radial-gradient(
+      55% 8.1rem at 80% 100%,
+      rgb(74 68 87 / 0.9) 60%,
+      transparent 61%
+    ),
+    radial-gradient(
+      45% 6.3rem at 50% 100%,
+      rgb(247 177 73 / 0.35) 60%,
+      transparent 61%
+    );
+}
+
+/* ---------------------------------------------------------------------
+   MARGARITAS (a María le encantan)
+   --------------------------------------------------------------------- */
+
+/* Separador de "Explorar": una margarita encima del h3.
+   Como .que-es__explorar es flex en columna, el ::before es
+   un hijo más y se coloca solo, centrado, encima del título */
+.que-es__explorar::before {
+  content: '';
+  width: 2.75rem;
+  aspect-ratio: 1;
+  background: url('/img/margarita-crema.svg') center / contain no-repeat;
+}
+
+/* Lista de sesiones: la margarita sustituye al punto "●".
+   content: "" / "" → el texto alternativo vacío hace que el lector no diga nada */
+.sesiones__datos li + li::before {
+  content: '' / '';
+  display: inline-block; /* Para poder darle ancho y alto */
+  width: 1em; /* 1em = tamaño de la letra: crece con el texto */
+  height: 1em;
+  vertical-align: -0.12em; /* La baja un pelín para alinearla con las letras */
+  background: url('/img/margarita.svg') center / contain no-repeat;
+}
+
+/* Pie: una margarita pequeña delante del copyright */
+.pie p:first-child::before {
+  content: '' / '';
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: 0.4em; /* Aire entre la flor y el texto */
+  vertical-align: -0.2em;
+  background: url('/img/margarita-crema.svg') center / contain no-repeat;
+}
+
+/* ---------------------------------------------------------------------
+   QUÉ ES · brillo central y franja lavanda
+   --------------------------------------------------------------------- */
+.que-es {
+  /* Brillo dorado: un óvalo (50% de ancho, 40% de alto) centrado detrás de la cita.
+     De dorado claro translúcido → transparente, sobre el ámbar de siempre.
+     Ojo: "background" (abreviado) borra el background-color anterior,
+     por eso repetimos el color de fondo al final de la línea */
+  background: radial-gradient(
+      50% 40% at 50% 45%,
+      rgb(255 213 138 / 0.7),
+      transparent 100%
+    )
+    var(--fondo-calido);
+  /* Franja lavanda fina: cierra el bloque y lo separa de "Sobre mí" */
+  border-bottom: 0.75rem solid var(--fondo-destacado);
+}
+
+/* ---------------------------------------------------------------------
+   SESIONES · círculo canela que asoma en la tarjeta
+   --------------------------------------------------------------------- */
+.sesiones__tarjeta {
+  position: relative; /* Referencia para colocar el círculo */
+  overflow: hidden; /* Recorta la parte del círculo que sale de la tarjeta */
+  isolation: isolate; /* El z-index:-1 queda dentro de la tarjeta, detrás del texto */
+}
+
+.sesiones__tarjeta::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 22rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  left: -8rem; /* Asoma por la esquina de abajo a la izquierda */
+  bottom: -12rem;
+  background-color: rgb(190 110 70 / 0.35); /* Canela translúcido */
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------------
+   SOBRE MÍ · doble aro en la foto
+   --------------------------------------------------------------------- */
+/* box-shadow con varias sombras SIN difuminado = anillos sólidos.
+   1.º anillo: arena de 0.75rem (el "hueco").  2.º: canela de 2px por fuera.
+   No ocupan espacio en la página, así que no mueven nada */
+.sobre-mi__foto {
+  box-shadow:
+    0 0 0 0.75rem var(--fondo-pagina),
+    0 0 0 calc(0.75rem + 2px) var(--linea-separadora);
+}
+
+/* En móvil el botón quedaría encima de las colinas: le damos más aire abajo */
+@media (max-width: 30em) {
+  .portada {
+    padding-bottom: calc(var(--espacio-seccion) + 3rem);
+  }
+}

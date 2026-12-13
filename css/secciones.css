@@ -13,9 +13,13 @@
   align-items: center; /* Centrado en vertical */
   gap: var(--espacio-m); /* Espacio entre los dos menús */
   padding: var(--espacio-m) 5%;
-  background-color: var(--fondo-destacado);
-  color: var(--texto-sobre-destacado);
+  background-color: var(--fondo-pagina); /* Arena, como el final de la página */
+  color: var(--texto); /* Texto oscuro: contraste 16:1 */
+  border-bottom: 1px solid var(--linea-separadora); /* Canela: sobre arena sí se ve */
   font-size: var(--texto-s);
+  position: sticky; /* Se queda "pegada" arriba al hacer scroll */
+  top: 0; /* ¿Dónde se pega? Arriba del todo */
+  z-index: 10; /* Por encima del resto (el sol, las colinas…) */
 }
 
 /* Quitamos los puntos de lista y el sangrado: los menús son listas
@@ -46,11 +50,62 @@
   text-decoration: underline; /* Al pasar el ratón se subraya */
 }
 
-/* Selector de atributo: marca en negrita el idioma de la página actual.
-   Reutilizamos aria-current, que ya estaba para el lector de pantalla */
+/* El contorno ámbar del foco no se ve sobre arena:
+   dentro de la cabecera lo pintamos canela oscuro (más de 3:1) */
+.cabecera a:focus-visible {
+  outline-color: var(--enlace);
+}
+
+/* Logo pequeño de la cabecera: enlace a Inicio */
+.cabecera__logo {
+  display: inline-flex;
+  margin-right: auto; /* Ocupa todo el hueco libre a su derecha: empuja el menú al otro lado */
+}
+
+.cabecera__logo img {
+  width: 2.5rem; /* 40px */
+  height: 2.5rem;
+  padding: 2px; /* Pequeño aro blanco alrededor */
+  background-color: var(--color-blanco);
+  border: 1px solid var(--linea-separadora); /* Aro canela, como la foto y los botones */
+  border-radius: 50%;
+}
+/* Escritorio (más de 30em): menú en mayúsculas y espaciado, como el rótulo de la portada.
+   min-width = "a partir de este ancho"; en móvil no se aplica y no ocupa más */
+@media (min-width: 30.01em) {
+  .cabecera {
+    gap: var(--espacio-l);
+    font-size: 0.8125rem; /* 13px: en mayúsculas la letra "pesa" más, la bajamos un poco */
+    letter-spacing: 0.14em; /* Aire entre letras: más ancho y elegante */
+    text-transform: uppercase; /* Mayúsculas solo visuales: el lector lee normal */
+    justify-content: flex-end; /* Menú a la derecha (el logo se queda a la izquierda) */
+  }
+
+  .menu__lista {
+    gap: var(--espacio-l); /* Más espacio entre opciones */
+  }
+}
+
+/* Al saltar a una sección, que empiece justo DEBAJO del menú fijo
+   (la cabecera mide ~6.5rem en escritorio). El aire ya lo da el relleno de cada sección */
+section[id] {
+  scroll-margin-top: 5rem; /* 80px: algo MENOS que la cabecera (~89px), así no asoma la sección anterior */
+}
+
+/* Sesiones no tiene relleno arriba: le damos margen extra para que la tarjeta respire.
+   "section.sesiones" (etiqueta + clase) pesa igual que "section[id]" (etiqueta + atributo);
+   como va DESPUÉS, gana ella */
+section.sesiones {
+  scroll-margin-top: 8rem;
+}
+
+/* Selector de atributo: marca el idioma de la página actual.
+   Reutilizamos aria-current, que ya estaba para el lector de pantalla.
+   Negrita + canela oscuro: no depende solo del color */
 .idiomas a[aria-current='page'] {
+  color: var(--enlace); /* Canela oscuro: 5,9:1 sobre arena */
   font-weight: 700;
-  text-decoration: underline;
+  text-decoration: none; /* Sin subrayado */
 }
 
 /* --- Botón (enlace con aspecto de botón; se usa en portada y sesiones) --- */
@@ -59,14 +114,40 @@
   padding: var(--espacio-s) var(--espacio-l);
   background-color: var(--boton-fondo);
   color: var(--boton-texto);
+  border: 2px solid var(--boton-borde); /* grosor  estilo  color */
   font-weight: 700;
   text-decoration: none;
   border-radius: var(--radio-pildora);
+  /* transition: anima el cambio entre el estado normal y el hover.
+     Le decimos QUÉ propiedades animar y cuánto tarda (0.2s = rápido y suave) */
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
 }
 
-.boton:hover {
+/* Ratón encima o foco de teclado: el botón "flota" */
+.boton:hover,
+.boton:focus-visible {
   color: var(--boton-texto); /* Evita que base.css lo pinte de canela */
-  text-decoration: underline;
+  background-color: #ffc266; /* Ámbar un poco más claro (contraste 11:1, sigue sobrado) */
+  transform: translateY(-2px); /* Sube 2px: sensación de elevarse */
+  box-shadow: 0 6px 14px rgb(30 27 38 / 0.25); /* Sombra suave debajo: x  y  difuminado  color */
+}
+
+/* Al pulsar: vuelve a su sitio, como si lo apretaras */
+.boton:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgb(30 27 38 / 0.25);
+}
+
+/* Si la persona pidió "reducir movimiento" en su sistema, no lo movemos
+   (algunas personas se marean con las animaciones). Mantiene color y sombra. */
+@media (prefers-reduced-motion: reduce) {
+  .boton:hover,
+  .boton:focus-visible {
+    transform: none;
+  }
 }
 
 /* --- Portada --- */
@@ -83,8 +164,12 @@
 
 /* Círculo blanco detrás del logo, como en el diseño */
 .portada__logo {
-  width: 11.5rem; /* 184px */
-  padding: 0.75rem;
+  /* 3/4 del tamaño anterior (11.5rem = 184px → 138px).
+     calc() hace la cuenta por nosotras y deja claro de dónde sale el número */
+  width: calc(11.5rem * 0.75);
+  padding: calc(
+    0.75rem * 0.75
+  ); /* El aro blanco también se reduce, para mantener la proporción */
   background-color: var(--color-blanco);
   border-radius: 50%; /* 50 % de redondeo = círculo */
 }
@@ -163,23 +248,18 @@
   font-style: italic;
 }
 
-/* --- Explorar --- */
-.explorar {
+/* --- Explorar (ahora vive DENTRO de .que-es) --- */
+.que-es__explorar {
   display: flex;
-  flex-direction: column;
-  align-items: center; /* Centra las cajas */
-  gap: var(--espacio-m); /* Espacio entre título y párrafos */
-  padding: var(--espacio-seccion) 5%;
-  text-align: center; /* Centra el texto; lo heredan los hijos */
+  flex-direction: column; /* Título y párrafos uno debajo de otro */
+  align-items: center; /* Centrados, como el resto del bloque */
+  gap: var(--espacio-m); /* Aire entre título y párrafos */
+  margin-top: var(--espacio-l); /* Separa este subapartado de la cita */
 }
 
-.explorar h2 {
-  color: var(--titulo-acento);
-  font-size: var(--titulo-m);
-}
-
-.explorar p {
-  max-width: var(--ancho-texto);
+/* El título de "Explorar", un poco más pequeño que el h2 del bloque */
+.que-es__explorar h3 {
+  font-size: var(--titulo-s);
 }
 
 /* --- Sobre mí --- */
@@ -188,7 +268,7 @@
   flex-direction: column;
   align-items: center;
   gap: var(--espacio-l);
-  padding: 0 5% var(--espacio-seccion); /* Sin relleno arriba: "Explorar" ya deja aire */
+  padding: var(--espacio-seccion) 5%; /* Ahora sí necesita relleno arriba */
 }
 
 /* El "marco" circular de la foto */
@@ -228,7 +308,7 @@
 .sesiones {
   display: flex;
   justify-content: center;
-  padding: 0 5% var(--espacio-seccion); /* Sin relleno arriba: "Sobre mí" ya deja aire */
+  padding: 0 5% var(--espacio-xl); /* Antes var(--espacio-seccion): SUTURA sube y queda más cerca */
 }
 
 /* La tarjeta lavanda */
@@ -300,8 +380,43 @@
 }
 
 /* flex: 0 0 8rem = no crece, no encoge, mide 8rem (128px) */
+/* El logo dentro de una "tarjeta": fondo blanco, borde canela y sombra suave */
 .sutura__logo {
-  flex: 0 0 8rem;
+  flex: 0 0 10rem; /* Algo más grande que antes (8rem) */
+  padding: var(--espacio-s); /* Aire entre el borde y el logo */
+  background-color: var(--color-blanco);
+  border: 1px solid var(--linea-separadora);
+  border-radius: var(
+    --radio-tarjeta
+  ); /* Esquinas redondeadas, como la tarjeta de sesiones */
+  box-shadow: 0 6px 18px rgb(30 27 38 / 0.1); /* Sombra muy suave: la "levanta" del fondo */
+}
+
+/* Título en canela, como "Hola, soy Maria" */
+.sutura h2 {
+  color: var(--titulo-acento);
+}
+
+/* "Conoce SUTURA": sin subrayado, con flecha */
+.sutura__enlace {
+  text-decoration: none;
+}
+
+/* La flecha la pone CSS. "/ ''" = texto alternativo vacío:
+   el lector no dice "flecha derecha" */
+.sutura__enlace::after {
+  content: '→' / '';
+  display: inline-block; /* Necesario para poder moverla con transform */
+  margin-left: 0.3em; /* Hueco entre el texto y la flecha */
+  transition: transform 0.2s ease;
+}
+
+.sutura__enlace:hover {
+  text-decoration: underline;
+}
+
+.sutura__enlace:hover::after {
+  transform: translateX(4px); /* La flecha "empuja" hacia fuera */
 }
 
 .sutura__logo img {
@@ -325,7 +440,9 @@
   text-transform: uppercase;
 }
 
+/* Título en canela, como "Hola, soy Maria" */
 .sutura h2 {
+  color: var(--titulo-acento);
   font-size: var(--titulo-s);
 }
 
@@ -346,14 +463,49 @@
 }
 
 .pie a {
-  color: var(--texto);
+  color: var(--enlace); /* Canela oscuro: el mismo que "Conoce SUTURA" */
   font-weight: 700;
+  text-decoration: none;
+}
+
+.pie a:hover {
+  color: var(--enlace-hover); /* Aún más oscuro al pasar el ratón */
+  text-decoration: underline;
+}
+
+/* El párrafo del pie en fila, para que el texto y el logo queden centrados en vertical */
+.pie p:last-child {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+/* El enlace también es flex: logo y palabra "SUTURA" alineados */
+.pie__sutura {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.pie__sutura img {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%; /* Logo redondo */
+  border: 1px solid var(--linea-separadora); /* Aro canela fino */
 }
 
 /* --- Ajustes para móvil ---
    @media aplica estas reglas solo si la pantalla mide 30em (480px) o menos.
    Casi todo ya se adapta solo (flex-wrap, clamp…); aquí solo afinamos */
 @media (max-width: 30em) {
+  /* Cabecera de móvil más baja: menos margen al saltar */
+  section[id] {
+    scroll-margin-top: 3.25rem; /* Algo menos que la cabecera de móvil (~3.5rem) */
+  }
+
+  section.sesiones {
+    scroll-margin-top: 5rem;
+  }
   .sesiones__tarjeta {
     padding: var(--espacio-l) var(--espacio-m); /* Menos relleno: más sitio para el texto */
   }
@@ -370,5 +522,43 @@
   /* En columna, flex-basis mediría el alto: lo devolvemos a su valor normal */
   .sesiones__datos li:last-child {
     flex-basis: auto;
+  }
+
+  /* Cabecera compacta en móvil: el menú ocupaba 3 líneas */
+  .cabecera {
+    gap: var(--espacio-xs); /* Menos hueco entre menú e idiomas */
+    padding: var(--espacio-s) 3%; /* Menos relleno arriba/abajo y a los lados */
+    font-size: 0.875rem; /* 14px: algo más pequeña, pero legible */
+  }
+
+  .menu__lista {
+    gap: var(--espacio-xs) var(--espacio-s); /* fila  columna: poco hueco vertical, algo más horizontal */
+  }
+
+  /* Zona de toque más alta: con letra pequeña, el dedo necesita
+     al menos 24px de alto para acertar (pauta de accesibilidad WCAG 2.5.8) */
+  .cabecera a {
+    display: inline-block; /* Para que el padding vertical cuente */
+    padding-block: 0.25rem; /* 4px arriba y abajo */
+  }
+
+  /* En móvil no cabe: "Inicio" ya está en el menú.
+     ".cabecera .cabecera__logo" (2 clases) pesa más que ".cabecera a" (clase + etiqueta),
+     así que este display: none gana */
+  .cabecera .cabecera__logo {
+    display: none;
+  }
+  
+  /* Móviles pequeños (≤ 384px, p. ej. 360px): el menú no cabía en una línea.
+   Letra un pelín menor y menos hueco entre opciones */
+  @media (max-width: 24em) {
+    .cabecera {
+      font-size: 0.8125rem; /* 13px */
+      padding-inline: 2%; /* padding-inline = solo izquierda y derecha */
+    }
+
+    .menu__lista {
+      gap: var(--espacio-xs) 0.625rem; /* fila  columna */
+    }
   }
 }

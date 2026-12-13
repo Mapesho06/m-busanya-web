@@ -33,6 +33,7 @@
         <link rel="stylesheet" href="/css/tokens.css">
         <link rel="stylesheet" href="/css/base.css">
         <link rel="stylesheet" href="/css/secciones.css">
+        <link rel="stylesheet" href="/css/decoracion.css">
     </head>
 
     <body>
@@ -40,11 +41,19 @@
         <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
         <header class="cabecera">
+            <!-- Logo pequeño que lleva a la portada (patrón habitual en webs).
+                 alt="Inicio" (ca: "Inici"): como la imagen es lo ÚNICO que hay dentro
+                 del enlace, su alt es el texto del enlace. Debe decir ADÓNDE lleva,
+                 no describir el dibujo. -->
+            <a class="cabecera__logo" href="#inicio">
+                <img src="/img/logo-maria.webp" alt="Inicio" width="40" height="40">
+            </a>
             <!-- aria-label distingue los dos nav: el lector dice "navegación Principal" -->
             <nav class="menu" aria-label="Principal">
                 <ul class="menu__lista">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#que-es">Cómo acompaño</a></li>
                     <li><a href="#sobre-mi">Sobre mí</a></li>
-                    <li><a href="#que-es">Facilitación de procesos</a></li>
                     <li><a href="#sesiones">Sesiones</a></li>
                 </ul>
             </nav>
@@ -74,7 +83,7 @@
             <!--  Primeras secciones - PORTADA -->
             <!-- aria-labelledby une la sección con su título: el lector anuncia
          "región: ¿Nos vemos y procesamos?" y se puede saltar entre regiones -->
-            <section class="portada" aria-labelledby="portada-titulo">
+            <section id="inicio" class="portada" aria-labelledby="portada-titulo">
                 <!-- picture ofrece dos formatos: el navegador coge el primero que entiende
            (webp, más ligero) y, si no puede, usa el png del <img> -->
                 <picture class="portada__logo">
@@ -121,16 +130,20 @@
                     </blockquote>
                     <figcaption>Inspirada en los estudios del neurocientífico Antonio Damasio</figcaption>
                 </figure>
-            </section>
-
-            <!-- QUÉ PODEMOS EXPLORAR JUNTAS -->
-
-            <section class="explorar" aria-labelledby="explorar-titulo">
-                <h2 id="explorar-titulo">¿Qué podemos explorar juntas?</h2>
-                <p>No necesitas tener un problema ni saber exactamente qué quieres trabajar. Podemos empezar por aquello
-                    que está presente en ti.</p>
-                <p>Puede ser una emoción, un dilema, un conflicto, una relación, una decisión, un sueño, una sensación
-                    corporal o algo que despierta tu curiosidad.</p>
+                <!-- "Explorar" ya no es una sección propia: es una parte de "Qué es".
+                     Por eso su título baja de h2 a h3 (un subapartado dentro del h2).
+                     Así el lector de pantalla entiende la jerarquía:
+                     h2 ¿Qué es…?  →  h3 ¿Qué podemos explorar juntas?
+                     Usamos <div> y no <section> porque solo agrupa para dar estilo. -->
+                <div class="que-es__explorar">
+                    <h3>¿Qué podemos explorar juntas?</h3>
+                    <p>No necesitas tener un problema ni saber exactamente qué quieres trabajar. Podemos empezar por
+                        aquello
+                        que está presente en ti.</p>
+                    <p>Puede ser una emoción, un dilema, un conflicto, una relación, una decisión, un sueño, una
+                        sensación
+                        corporal o algo que despierta tu curiosidad.</p>
+                </div>
             </section>
 
             <!-- SOBRE MÍ -->
@@ -200,8 +213,8 @@
                     <p>Acompaño como parte de SUTURA, una red de mujeres profesionales que acompaña a personas, grupos y
                         organizaciones en Barcelona, desde el «hacer con» y no el «hacer por».</p>
                     <!-- Texto de enlace descriptivo: "Conoce SUTURA" se entiende solo.
-             Evitamos "pincha aquí", que fuera de contexto no dice nada -->
-                    <a href="https://sutura-web.netlify.app/">Conoce SUTURA</a>
+             La clase sutura__enlace le pone la flecha → (desde el CSS) -->
+                    <a class="sutura__enlace" href="https://sutura-web.netlify.app/">Conoce SUTURA</a>
                 </div>
             </section>
 
@@ -211,7 +224,13 @@
        que se repetiría en cualquier página -->
         <footer class="pie">
             <p>© 2026 Maria Busanya Vilar</p>
-            <p>Forma parte de la red <a href="https://sutura-web.netlify.app/">SUTURA</a></p>
+            <!-- alt="" porque el logo es decorativo: el texto "SUTURA" ya dice adónde lleva.
+                 Con alt descriptivo, el lector diría "Logotipo de SUTURA SUTURA" -->
+            <p>Forma parte de la red
+                <a class="pie__sutura" href="https://sutura-web.netlify.app/">
+                    <img src="/img/logo-sutura.webp" alt="" width="32" height="32">SUTURA
+                </a>
+            </p>
         </footer>
 
 
