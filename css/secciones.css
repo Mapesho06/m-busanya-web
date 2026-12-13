@@ -188,7 +188,7 @@
   flex-direction: column;
   align-items: center;
   gap: var(--espacio-l);
-  padding: var(--espacio-seccion) 5%;
+  padding: 0 5% var(--espacio-seccion); /* Sin relleno arriba: "Explorar" ya deja aire */
 }
 
 /* El "marco" circular de la foto */
@@ -272,6 +272,16 @@
   color: var(--titulo-acento);
 }
 
+/* :last-child = el último li (la oferta): ocupa toda la fila (flex-basis: 100 %)
+   y no lleva punto (content: none anula el ::before) */
+.sesiones__datos li:last-child {
+  flex-basis: 100%;
+}
+
+.sesiones__datos li:last-child::before {
+  content: none;
+}
+
 .sesiones__lema {
   color: var(--color-crema);
   font-size: var(--texto-s);
@@ -346,5 +356,14 @@
 @media (max-width: 30em) {
   .sesiones__tarjeta {
     padding: var(--espacio-l) var(--espacio-m); /* Menos relleno: más sitio para el texto */
+  }
+
+  /* En móvil, un dato por línea y sin puntos */
+  .sesiones__datos {
+    flex-direction: column;
+  }
+
+  .sesiones__datos li + li::before {
+    content: none;
   }
 }
