@@ -202,9 +202,8 @@
                     <h2 id="sutura-titulo">SUTURA</h2>
                     <p>Acompanyo com a part de SUTURA, una xarxa de dones professionals que acompanya persones, grups i
                         organitzacions a Barcelona, des del «fer amb» i no del «fer per».</p>
-                    <!-- Texto de enlace descriptivo: "Conoce SUTURA" se entiende solo.
-             Evitamos "pincha aquí", que fuera de contexto no dice nada -->
-                    <a href="https://sutura-web.netlify.app/">Coneix SUTURA</a>
+                    <!-- Texto de enlace descriptivo. La clase sutura__enlace le pone la flecha → -->
+                    <a class="sutura__enlace" href="https://sutura-web.netlify.app/">Coneix SUTURA</a>
                 </div>
             </section>
 
@@ -214,7 +213,12 @@
        que se repetiría en cualquier página -->
         <footer class="pie">
             <p>© 2026 Maria Busanya Vilar</p>
-            <p>Forma part de la xarxa <a href="https://sutura-web.netlify.app/">SUTURA</a></p>
+            <!-- alt="" porque el logo es decorativo: el texto "SUTURA" ya dice adónde lleva -->
+            <p>Forma part de la xarxa
+                <a class="pie__sutura" href="https://sutura-web.netlify.app/">
+                    <img src="/img/logo-sutura.webp" alt="" width="32" height="32">SUTURA
+                </a>
+            </p>
         </footer>
 
 

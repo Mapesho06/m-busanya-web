@@ -332,8 +332,43 @@
 }
 
 /* flex: 0 0 8rem = no crece, no encoge, mide 8rem (128px) */
+/* El logo dentro de una "tarjeta": fondo blanco, borde canela y sombra suave */
 .sutura__logo {
-  flex: 0 0 8rem;
+  flex: 0 0 10rem; /* Algo más grande que antes (8rem) */
+  padding: var(--espacio-s); /* Aire entre el borde y el logo */
+  background-color: var(--color-blanco);
+  border: 1px solid var(--linea-separadora);
+  border-radius: var(
+    --radio-tarjeta
+  ); /* Esquinas redondeadas, como la tarjeta de sesiones */
+  box-shadow: 0 6px 18px rgb(30 27 38 / 0.1); /* Sombra muy suave: la "levanta" del fondo */
+}
+
+/* Título en canela, como "Hola, soy Maria" */
+.sutura h2 {
+  color: var(--titulo-acento);
+}
+
+/* "Conoce SUTURA": sin subrayado, con flecha */
+.sutura__enlace {
+  text-decoration: none;
+}
+
+/* La flecha la pone CSS. "/ ''" = texto alternativo vacío:
+   el lector no dice "flecha derecha" */
+.sutura__enlace::after {
+  content: '→' / '';
+  display: inline-block; /* Necesario para poder moverla con transform */
+  margin-left: 0.3em; /* Hueco entre el texto y la flecha */
+  transition: transform 0.2s ease;
+}
+
+.sutura__enlace:hover {
+  text-decoration: underline;
+}
+
+.sutura__enlace:hover::after {
+  transform: translateX(4px); /* La flecha "empuja" hacia fuera */
 }
 
 .sutura__logo img {
@@ -357,7 +392,9 @@
   text-transform: uppercase;
 }
 
+/* Título en canela, como "Hola, soy Maria" */
 .sutura h2 {
+  color: var(--titulo-acento);
   font-size: var(--titulo-s);
 }
 
@@ -378,8 +415,35 @@
 }
 
 .pie a {
-  color: var(--texto);
+  color: var(--enlace); /* Canela oscuro: el mismo que "Conoce SUTURA" */
   font-weight: 700;
+  text-decoration: none;
+}
+
+.pie a:hover {
+  color: var(--enlace-hover); /* Aún más oscuro al pasar el ratón */
+  text-decoration: underline;
+}
+
+/* El párrafo del pie en fila, para que el texto y el logo queden centrados en vertical */
+.pie p:last-child {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+/* El enlace también es flex: logo y palabra "SUTURA" alineados */
+.pie__sutura {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.pie__sutura img {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%; /* Logo redondo */
+  border: 1px solid var(--linea-separadora); /* Aro canela fino */
 }
 
 /* --- Ajustes para móvil ---
