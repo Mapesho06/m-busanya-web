@@ -405,7 +405,7 @@ section.sesiones {
 /* La flecha la pone CSS. "/ ''" = texto alternativo vacío:
    el lector no dice "flecha derecha" */
 .sutura__enlace::after {
-  content: '→' / '';
+  content: '↗' / '';
   display: inline-block; /* Necesario para poder moverla con transform */
   margin-left: 0.3em; /* Hueco entre el texto y la flecha */
   transition: transform 0.2s ease;
@@ -548,7 +548,7 @@ section.sesiones {
   .cabecera .cabecera__logo {
     display: none;
   }
-  
+
   /* Móviles pequeños (≤ 384px, p. ej. 360px): el menú no cabía en una línea.
    Letra un pelín menor y menos hueco entre opciones */
   @media (max-width: 24em) {
