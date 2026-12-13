@@ -17,6 +17,9 @@
   color: var(--texto); /* Texto oscuro: contraste 16:1 */
   border-bottom: 1px solid var(--linea-separadora); /* Canela: sobre arena sí se ve */
   font-size: var(--texto-s);
+  position: sticky; /* Se queda "pegada" arriba al hacer scroll */
+  top: 0; /* ¿Dónde se pega? Arriba del todo */
+  z-index: 10; /* Por encima del resto (el sol, las colinas…) */
 }
 
 /* Quitamos los puntos de lista y el sangrado: los menús son listas
@@ -53,11 +56,34 @@
   outline-color: var(--enlace);
 }
 
-/* Selector de atributo: marca en negrita el idioma de la página actual.
-   Reutilizamos aria-current, que ya estaba para el lector de pantalla */
+/* Escritorio (más de 30em): menú en mayúsculas y espaciado, como el rótulo de la portada.
+   min-width = "a partir de este ancho"; en móvil no se aplica y no ocupa más */
+@media (min-width: 30.01em) {
+  .cabecera {
+    gap: var(--espacio-l);
+    font-size: 0.8125rem; /* 13px: en mayúsculas la letra "pesa" más, la bajamos un poco */
+    letter-spacing: 0.14em; /* Aire entre letras: más ancho y elegante */
+    text-transform: uppercase; /* Mayúsculas solo visuales: el lector lee normal */
+  }
+
+  .menu__lista {
+    gap: var(--espacio-l); /* Más espacio entre opciones */
+  }
+}
+
+/* Al saltar a una sección (#sobre-mi…), que el título no quede tapado
+   debajo del menú fijo: deja 5rem de margen arriba al llegar */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Selector de atributo: marca el idioma de la página actual.
+   Reutilizamos aria-current, que ya estaba para el lector de pantalla.
+   Negrita + canela oscuro: no depende solo del color */
 .idiomas a[aria-current='page'] {
+  color: var(--enlace); /* Canela oscuro: 5,9:1 sobre arena */
   font-weight: 700;
-  text-decoration: underline;
+  text-decoration: none; /* Sin subrayado */
 }
 
 /* --- Botón (enlace con aspecto de botón; se usa en portada y sesiones) --- */
