@@ -62,11 +62,36 @@
   font-weight: 700;
   text-decoration: none;
   border-radius: var(--radio-pildora);
+  /* transition: anima el cambio entre el estado normal y el hover.
+     Le decimos QUÉ propiedades animar y cuánto tarda (0.2s = rápido y suave) */
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
 }
 
-.boton:hover {
+/* Ratón encima o foco de teclado: el botón "flota" */
+.boton:hover,
+.boton:focus-visible {
   color: var(--boton-texto); /* Evita que base.css lo pinte de canela */
-  text-decoration: underline;
+  background-color: #ffc266; /* Ámbar un poco más claro (contraste 11:1, sigue sobrado) */
+  transform: translateY(-2px); /* Sube 2px: sensación de elevarse */
+  box-shadow: 0 6px 14px rgb(30 27 38 / 0.25); /* Sombra suave debajo: x  y  difuminado  color */
+}
+
+/* Al pulsar: vuelve a su sitio, como si lo apretaras */
+.boton:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgb(30 27 38 / 0.25);
+}
+
+/* Si la persona pidió "reducir movimiento" en su sistema, no lo movemos
+   (algunas personas se marean con las animaciones). Mantiene color y sombra. */
+@media (prefers-reduced-motion: reduce) {
+  .boton:hover,
+  .boton:focus-visible {
+    transform: none;
+  }
 }
 
 /* --- Portada --- */
