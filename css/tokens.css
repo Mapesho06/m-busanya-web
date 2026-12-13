@@ -1,0 +1,61 @@
+/* ==========================================================================
+   tokens.css: design tokens de la marca de María Busanya Vilar
+   Aquí viven todas las decisiones de diseño reutilizables. El resto del CSS
+   solo usa estas variables, nunca valores sueltos.
+   Contrastes comprobados con WCAG 2.2 (mínimo 4,5:1 texto normal,
+   3:1 texto grande o elementos gráficos).
+   ========================================================================== */
+
+:root {
+  /* --- Paleta de marca: los colores "en bruto" --- */
+  --color-lavanda: #5D576B;        /* Portada y tarjeta de sesiones */
+  --color-ambar: #F7B149;          /* Botones y sección central */
+  --color-canela: #BE6E46;         /* Solo títulos grandes, bordes y adornos */
+  --color-canela-oscuro: #9A5534;  /* Enlaces sobre arena (5,5:1) */
+  --color-crema: #FFEECF;          /* Texto secundario sobre lavanda (6,0:1) */
+  --color-arena: #FCFBF9;          /* Fondo: el mismo tono que la web de SUTURA */
+  --color-blanco: #FFFFFF;
+  --color-tinta: #1E1B26;          /* Texto principal (16,4:1 sobre arena) */
+  --color-tinta-intensa: #120F16;  /* Texto sobre ámbar (10,3:1) */
+
+   /* --- Colores con función: usar ESTOS en los componentes --- */
+  --fondo-pagina: var(--color-arena);
+  --texto: var(--color-tinta);
+  --texto-suave: var(--color-lavanda);          /* 6,7:1 sobre arena */
+  --enlace: var(--color-canela-oscuro);
+  --enlace-hover: #7A4228;                      /* Canela aún más oscura al pasar el ratón */
+  --fondo-destacado: var(--color-lavanda);      /* Portada y tarjeta */
+  --texto-sobre-destacado: var(--color-blanco); /* 6,9:1 */
+  --boton-fondo: var(--color-ambar);
+  --boton-texto: var(--color-tinta-intensa);
+  --foco: var(--color-ambar);                   /* Contorno al navegar con teclado */
+
+    /* --- Tipografía --- */
+  --fuente-titulos: "Fraunces", Georgia, "Times New Roman", serif;
+  --fuente-texto: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --texto-s: 1rem;      /* 16px */
+  --texto-m: 1.125rem;  /* 18px: texto base, algo más grande para leer mejor */
+  --texto-l: 1.25rem;   /* 20px */
+  --titulo-s: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem); /*clam(mínimo, preferido, máximo) hace que un tamaño crezca con el ancho de la pantalla, pero sin bajar del mínimo ni pasar del máximo.*/
+  --titulo-m: clamp(2rem, 1.5rem + 2.2vw, 2.75rem);
+  --titulo-xl: clamp(2.75rem, 1.6rem + 5vw, 5rem);   /* Título de la portada */
+  --cita: clamp(1.5rem, 1.2rem + 1.2vw, 1.875rem);
+
+  --interlineado: 1.65;
+  --interlineado-titulos: 1.1;
+
+    /* --- Espacios (escala de 8 en 8px) Usar siempre los mismos saltos es lo que hace que un diseño se vea ordenado --- */
+  --espacio-xs: 0.5rem;  /* 8px */
+  --espacio-s: 1rem;     /* 16px */
+  --espacio-m: 1.5rem;   /* 24px */
+  --espacio-l: 2rem;     /* 32px */
+  --espacio-xl: 3.5rem;  /* 56px */
+  --espacio-seccion: clamp(4rem, 2.5rem + 6vw, 7.5rem); /* Relleno arriba y abajo de cada sección */
+
+  /* --- Formas y medidas --- */
+  --radio-pildora: 999px;  /* Botones redondeados del todo */
+  --radio-tarjeta: 2rem;
+  --ancho-texto: 40rem;    /* Unos 65 caracteres por línea: lectura cómoda */
+  --ancho-contenido: 45rem;
+}
