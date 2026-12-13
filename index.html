@@ -92,12 +92,17 @@
                     que eres.</p>
                 <!-- Es un enlace (lleva a otra web), aunque parezca un botón: por eso <a> y no <button>.
            El texto oculto avisa a quien usa lector de que sale de la web -->
+                <!-- El span .solo-lectores no se ve en pantalla, pero el lector de pantalla
+            lo lee: avisa de que el enlace lleva a otra web (Calendly).
+            Quien ve la pantalla lo deduce; quien no la ve, necesita que se lo digan
+            para no desorientarse al salir de la página de María. -->
                 <a class="boton" href="https://calendly.com/mariabusanya/ens-veiem-i-processem">
                     Reserva tu sesión<span class="solo-lectores"> (se abre Calendly)</span>
                 </a>
             </section>
 
             <!-- QUÉ ES LA FACILITACIÓN DE PROCESOS -->
+
             <!-- id="que-es" es el destino del enlace del menú "Facilitación de procesos" -->
             <section id="que-es" class="que-es" aria-labelledby="que-es-titulo">
                 <h2 id="que-es-titulo">¿Qué es la facilitación de procesos?</h2>
@@ -117,14 +122,8 @@
                 </figure>
             </section>
 
-            <!-- QUÉ PODEMOS EXPLORAR JUNTAS ==================================== -->
-            <!-- RETO: escribe tú esta sección siguiendo el modelo de la anterior.
-         - Clase de la sección: explorar
-         - No necesita id (no hay enlace en el menú que lleve aquí)
-         - Título h2: ¿Qué podemos explorar juntas?
-         - Párrafo 1: No necesitas tener un problema ni saber exactamente qué quieres trabajar. Podemos empezar por aquello que está presente en ti.
-         - Párrafo 2: Puede ser una emoción, un dilema, un conflicto, una relación, una decisión, un sueño, una sensación corporal o algo que despierta tu curiosidad.
-         Que no se te olvide unir la sección con su título. -->
+            <!-- QUÉ PODEMOS EXPLORAR JUNTAS -->
+
             <section class="explorar" aria-labelledby="explorar-titulo">
                 <h2 id="explorar-titulo">¿Qué podemos explorar juntas?</h2>
                 <p>No necesitas tener un problema ni saber exactamente qué quieres trabajar. Podemos empezar por aquello
@@ -132,7 +131,82 @@
                 <p>Puede ser una emoción, un dilema, un conflicto, una relación, una decisión, un sueño, una sensación
                     corporal o algo que despierta tu curiosidad.</p>
             </section>
+
+            <!-- SOBRE MÍ -->
+
+            <!-- id="sobre-mi" es el destino del enlace "Sobre mí" del menú -->
+            <section id="sobre-mi" class="sobre-mi" aria-labelledby="sobre-mi-titulo">
+                <!-- PENDIENTE: cuando llegue la foto de María, este div se cambia por un
+           <picture> (webp + jpg) con un alt que la describa.
+           Mientras tanto es un círculo decorativo: aria-hidden="true" hace que
+           el lector de pantalla lo ignore, porque no aporta información -->
+                <div class="sobre-mi__foto sobre-mi__foto--pendiente" aria-hidden="true"></div>
+                <h2 id="sobre-mi-titulo">Hola, soy Maria</h2>
+                <!-- Agrupamos los párrafos en un div solo para poder darles estilo juntos
+           (ancho máximo de lectura). div no tiene significado: es una "caja" -->
+                <div class="sobre-mi__texto">
+                    <p>Soy una persona curiosa por la vida, por la complejidad humana y por las diferentes maneras de
+                        ser, sentir y habitar el mundo.</p>
+                    <p>Mi recorrido profesional nace de la intervención social y comunitaria, la cooperación
+                        internacional y la mediación, y continúa desarrollándose a través del Trabajo de Procesos.</p>
+                    <p>Me apasiona explorar el universo emocional, la sabiduría del cuerpo, los conflictos, las
+                        dinámicas de poder y aquello que permanece en los márgenes de nuestra conciencia.</p>
+                    <p>Acompaño desde la apertura a lo desconocido, el cuidado y la confianza en tus propios recursos,
+                        con una mirada feminista, interseccional y anticolonial.</p>
+                </div>
+            </section>
+
+            <!-- SESIONES INDIVIDUALES -->
+            <section id="sesiones" class="sesiones" aria-labelledby="sesiones-titulo">
+                <!-- La tarjeta lavanda del diseño: un div para poder darle fondo y bordes redondeados -->
+                <div class="sesiones__tarjeta">
+                    <h2 id="sesiones-titulo">Sesiones individuales</h2>
+                    <!-- Lista de verdad (ul) y no texto con puntos: el lector anuncia
+             "lista, 3 elementos" y la persona sabe cuántos datos vienen -->
+                    <ul class="sesiones__datos">
+                        <li>50 minutos</li>
+                        <li>Online o presencial</li>
+                        <li>15 € por sesión</li>
+                        <li><strong>¡La primera sesión es gratuita!</strong></li>
+                    </ul>
+                    <a class="boton" href="https://calendly.com/mariabusanya/ens-veiem-i-processem">
+                        Elige tu sesión<span class="solo-lectores">(se abre Calendly)</span>
+                    </a>
+                    <p class="sesiones__lema">Sin prisas, sucede la sorpresa y, sin juicios, nos envuelve la esencia.
+                    </p>
+                </div>
+            </section>
+
+            <!-- RED SUTURA -->
+            <section class="sutura" aria-labelledby="sutura-titulo">
+                <picture class="sutura__logo">
+                    <source srcset="/img/logo-sutura.webp" type="image/webp">
+                    <img src="/img/logo-sutura.jpg" width="254" height="256"
+                        alt="Logotipo de SUTURA: ramas verdes y naranjas entrelazadas en un nudo">
+                </picture>
+                <div class="sutura__texto">
+                    <!-- El rótulo pequeño va ANTES del título en pantalla, pero es un p:
+             no es un título, solo una etiqueta decorativa -->
+                    <p class="sutura__rotulo">Parte de la red</p>
+                    <h2 id="sutura-titulo">SUTURA</h2>
+                    <p>Acompaño como parte de SUTURA, una red de mujeres profesionales que acompaña a personas, grupos y
+                        organizaciones en Barcelona, desde el «hacer con» y no el «hacer por».</p>
+                    <!-- Texto de enlace descriptivo: "Conoce SUTURA" se entiende solo.
+             Evitamos "pincha aquí", que fuera de contexto no dice nada -->
+                    <a href="https://sutura-web.netlify.app/">Conoce SUTURA</a>
+                </div>
+            </section>
+
         </main>
+
+        <!-- PIE: fuera de main, porque no es el contenido principal sino información
+       que se repetiría en cualquier página -->
+        <footer class="pie">
+            <p>© 2026 Maria Busanya Vilar</p>
+            <p>Forma parte de la red <a href="https://sutura-web.netlify.app/">SUTURA</a></p>
+        </footer>
+
+
     </body>
 
 </html>
