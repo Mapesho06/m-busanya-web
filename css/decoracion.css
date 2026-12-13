@@ -58,23 +58,62 @@
      color sólido hasta el 60% y transparente desde el 61% → un óvalo nítido.
      "60% 9rem at 15% 100%" = ancho 60%, alto 9rem, centrado abajo a la izquierda */
   background:
+    /* El ramo: posición 3% 100% (abajo a la izquierda, lejos del sol).
+       Tamaño fluido: mínimo 15rem, ideal 36% del ancho de pantalla, máximo 30rem.
+       auto = el alto se calcula solo para no deformarlo */
+    url('/img/ramo-margaritas.svg') 3% 100% / clamp(15rem, 36vw, 30rem) auto
+      no-repeat,
     radial-gradient(
       60% 9rem at 15% 100%,
       rgb(190 110 70 / 0.45) 60%,
       transparent 61%
     ),
-    /* colina canela, izquierda */
     radial-gradient(
-        55% 8.1rem at 80% 100%,
-        rgb(74 68 87 / 0.9) 60%,
-        transparent 61%
-      ),
-    /* colina lavanda oscura, derecha */
+      55% 8.1rem at 80% 100%,
+      rgb(74 68 87 / 0.9) 60%,
+      transparent 61%
+    ),
     radial-gradient(
-        45% 6.3rem at 50% 100%,
-        rgb(247 177 73 / 0.35) 60%,
-        transparent 61%
-      ); /* colina ámbar, centro */
+      45% 6.3rem at 50% 100%,
+      rgb(247 177 73 / 0.35) 60%,
+      transparent 61%
+    );
+}
+
+/* ---------------------------------------------------------------------
+   MARGARITAS (a María le encantan)
+   --------------------------------------------------------------------- */
+
+/* Separador de "Explorar": una margarita encima del h3.
+   Como .que-es__explorar es flex en columna, el ::before es
+   un hijo más y se coloca solo, centrado, encima del título */
+.que-es__explorar::before {
+  content: '';
+  width: 2.75rem;
+  aspect-ratio: 1;
+  background: url('/img/margarita-crema.svg') center / contain no-repeat;
+}
+
+/* Lista de sesiones: la margarita sustituye al punto "●".
+   content: "" / "" → el texto alternativo vacío hace que el lector no diga nada */
+.sesiones__datos li + li::before {
+  content: '' / '';
+  display: inline-block; /* Para poder darle ancho y alto */
+  width: 1em; /* 1em = tamaño de la letra: crece con el texto */
+  height: 1em;
+  vertical-align: -0.12em; /* La baja un pelín para alinearla con las letras */
+  background: url('/img/margarita.svg') center / contain no-repeat;
+}
+
+/* Pie: una margarita pequeña delante del copyright */
+.pie p:first-child::before {
+  content: '' / '';
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: 0.4em; /* Aire entre la flor y el texto */
+  vertical-align: -0.2em;
+  background: url('/img/margarita-crema.svg') center / contain no-repeat;
 }
 
 /* En móvil el botón quedaría encima de las colinas: le damos más aire abajo */

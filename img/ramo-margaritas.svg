@@ -1,0 +1,201 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 200' xmlns:c2pa="http://c2pa.org/manifest">
+<!-- Ramo de margaritas con tallos y hierba para las colinas de la portada. Decorativo (se usa como fondo CSS). Tallos crema, no verdes: el verde es de SUTURA. -->
+<path d='M40 200 Q36.8 140.0 28.0 80' fill='none' stroke='#FFEECF' stroke-width='2' stroke-linecap='round' opacity='.85'/>
+<ellipse cx='32.4' cy='164.0' rx='7' ry='2.6' fill='#FFEECF' opacity='.75' transform='rotate(-35 38.4 164.0)'/>
+<path d='M70 200 Q72.0 152.5 77.5 105' fill='none' stroke='#FFEECF' stroke-width='2' stroke-linecap='round' opacity='.85'/>
+<ellipse cx='77.0' cy='171.5' rx='7' ry='2.6' fill='#FFEECF' opacity='.75' transform='rotate(35 71.0 171.5)'/>
+<path d='M98 200 Q96.8 132.5 93.5 65' fill='none' stroke='#FFEECF' stroke-width='2' stroke-linecap='round' opacity='.85'/>
+<ellipse cx='91.4' cy='159.5' rx='7' ry='2.6' fill='#FFEECF' opacity='.75' transform='rotate(-35 97.4 159.5)'/>
+<path d='M130 200 Q133.2 160.0 142.0 120' fill='none' stroke='#FFEECF' stroke-width='2' stroke-linecap='round' opacity='.85'/>
+<ellipse cx='137.6' cy='176.0' rx='7' ry='2.6' fill='#FFEECF' opacity='.75' transform='rotate(35 131.6 176.0)'/>
+<path d='M150 200 Q147.6 144.0 141.0 88' fill='none' stroke='#FFEECF' stroke-width='2' stroke-linecap='round' opacity='.85'/>
+<ellipse cx='142.8' cy='166.4' rx='7' ry='2.6' fill='#FFEECF' opacity='.75' transform='rotate(-35 148.8 166.4)'/>
+<path d='M185 200 Q186.6 165.0 191.0 130' fill='none' stroke='#FFEECF' stroke-width='2' stroke-linecap='round' opacity='.85'/>
+<ellipse cx='191.8' cy='179.0' rx='7' ry='2.6' fill='#FFEECF' opacity='.75' transform='rotate(35 185.8 179.0)'/>
+<path d='M60 200 Q56.0 170.0 45.0 140' fill='none' stroke='#FFEECF' stroke-width='2' stroke-linecap='round' opacity='.85'/>
+<ellipse cx='52.0' cy='182.0' rx='7' ry='2.6' fill='#FFEECF' opacity='.75' transform='rotate(-35 58.0 182.0)'/>
+<path d='M118 200 Q120.4 172.5 127.0 145' fill='none' stroke='#FFEECF' stroke-width='2' stroke-linecap='round' opacity='.85'/>
+<ellipse cx='125.2' cy='183.5' rx='7' ry='2.6' fill='#FFEECF' opacity='.75' transform='rotate(35 119.2 183.5)'/>
+<g transform='translate(28.0 80) rotate(-16) scale(1 0.82)'>
+<g fill='#FFFFFF'>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(0)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(26)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(51)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(77)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(103)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(129)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(154)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(180)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(206)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(231)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(257)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(283)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(309)'/>
+<ellipse cx='0' cy='-7.2' rx='2.5' ry='5.9' transform='rotate(334)'/>
+</g>
+<circle r='3.6' fill='#F7B149'/>
+<circle r='3.6' fill='none' stroke='#BE6E46' stroke-width='0.6' opacity='.6'/>
+</g>
+<g transform='translate(77.5 105) rotate(10) scale(1 0.82)'>
+<g fill='#FFFFFF'>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(0)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(26)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(51)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(77)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(103)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(129)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(154)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(180)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(206)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(231)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(257)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(283)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(309)'/>
+<ellipse cx='0' cy='-6.1' rx='2.1' ry='5.0' transform='rotate(334)'/>
+</g>
+<circle r='3.1' fill='#F7B149'/>
+<circle r='3.1' fill='none' stroke='#BE6E46' stroke-width='0.6' opacity='.6'/>
+</g>
+<g transform='translate(93.5 65) rotate(-6) scale(1 0.82)'>
+<g fill='#FFFFFF'>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(0)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(26)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(51)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(77)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(103)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(129)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(154)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(180)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(206)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(231)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(257)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(283)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(309)'/>
+<ellipse cx='0' cy='-8.2' rx='2.9' ry='6.8' transform='rotate(334)'/>
+</g>
+<circle r='4.2' fill='#F7B149'/>
+<circle r='4.2' fill='none' stroke='#BE6E46' stroke-width='0.6' opacity='.6'/>
+</g>
+<g transform='translate(142.0 120) rotate(16) scale(1 0.82)'>
+<g fill='#FFFFFF'>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(0)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(26)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(51)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(77)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(103)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(129)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(154)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(180)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(206)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(231)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(257)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(283)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(309)'/>
+<ellipse cx='0' cy='-5.5' rx='1.9' ry='4.5' transform='rotate(334)'/>
+</g>
+<circle r='2.8' fill='#F7B149'/>
+<circle r='2.8' fill='none' stroke='#BE6E46' stroke-width='0.6' opacity='.6'/>
+</g>
+<g transform='translate(141.0 88) rotate(-12) scale(1 0.82)'>
+<g fill='#FFFFFF'>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(0)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(26)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(51)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(77)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(103)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(129)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(154)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(180)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(206)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(231)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(257)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(283)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(309)'/>
+<ellipse cx='0' cy='-6.6' rx='2.3' ry='5.4' transform='rotate(334)'/>
+</g>
+<circle r='3.4' fill='#F7B149'/>
+<circle r='3.4' fill='none' stroke='#BE6E46' stroke-width='0.6' opacity='.6'/>
+</g>
+<g transform='translate(191.0 130) rotate(8) scale(1 0.82)'>
+<g fill='#FFFFFF'>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(0)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(26)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(51)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(77)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(103)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(129)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(154)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(180)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(206)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(231)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(257)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(283)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(309)'/>
+<ellipse cx='0' cy='-5.0' rx='1.7' ry='4.0' transform='rotate(334)'/>
+</g>
+<circle r='2.5' fill='#F7B149'/>
+<circle r='2.5' fill='none' stroke='#BE6E46' stroke-width='0.6' opacity='.6'/>
+</g>
+<g transform='translate(45.0 140) rotate(-20) scale(1 0.82)'>
+<g fill='#FFFFFF'>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(0)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(26)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(51)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(77)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(103)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(129)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(154)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(180)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(206)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(231)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(257)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(283)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(309)'/>
+<ellipse cx='0' cy='-4.4' rx='1.5' ry='3.6' transform='rotate(334)'/>
+</g>
+<circle r='2.2' fill='#F7B149'/>
+<circle r='2.2' fill='none' stroke='#BE6E46' stroke-width='0.6' opacity='.6'/>
+</g>
+<g transform='translate(127.0 145) rotate(12) scale(1 0.82)'>
+<g fill='#FFFFFF'>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(0)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(26)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(51)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(77)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(103)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(129)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(154)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(180)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(206)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(231)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(257)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(283)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(309)'/>
+<ellipse cx='0' cy='-3.9' rx='1.3' ry='3.1' transform='rotate(334)'/>
+</g>
+<circle r='2.0' fill='#F7B149'/>
+<circle r='2.0' fill='none' stroke='#BE6E46' stroke-width='0.6' opacity='.6'/>
+</g>
+<path d='M78 200 q0.9 -5.1 1.8 -10.1' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M25 200 q-0.8 -7.8 -1.6 -15.5' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M22 200 q-2.8 -7.6 -5.6 -15.1' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M101 200 q-2.5 -4.5 -4.9 -9.0' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M99 200 q-2.3 -9.8 -4.5 -19.6' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M57 200 q2.7 -8.4 5.4 -16.8' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M131 200 q2.9 -6.8 5.7 -13.6' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M20 200 q-1.3 -10.0 -2.5 -20.0' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M40 200 q-1.1 -4.8 -2.3 -9.6' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M181 200 q0.5 -5.3 1.0 -10.5' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M144 200 q0.3 -6.6 0.6 -13.2' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M23 200 q-1.8 -4.4 -3.5 -8.8' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M153 200 q-1.1 -7.0 -2.2 -14.0' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M133 200 q-1.2 -7.2 -2.4 -14.3' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M177 200 q-1.5 -8.9 -3.1 -17.8' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M131 200 q2.3 -7.7 4.5 -15.4' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M163 200 q2.9 -6.0 5.8 -12.0' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M35 200 q1.5 -6.9 3.1 -13.9' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M42 200 q-2.8 -7.4 -5.5 -14.8' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M150 200 q0.4 -9.4 0.9 -18.7' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M194 200 q1.2 -6.2 2.3 -12.4' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<path d='M135 200 q-0.3 -8.1 -0.5 -16.1' stroke='#FFEECF' stroke-width='1.4' fill='none' stroke-linecap='round' opacity='.55'/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5ZDY0NzkwMi1iNGJmLTQ1MzQtYWI4ZC1jNGEyODhhMzZhMTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLsbnJtMErFw0st9+DXBTD0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2Y2UwMmU5My03ZjVhLTQxYjQtOTI5ZS1hY2NlYzI1OTU5YjdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoB1B8LRwGgBqyZZazFh+1CAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg7WZPqvnxPS0IYt/lz5Fl1SZoX/7gYx0jj/G/710MGZOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaC58YeWtCXFDJo9fML+CDfwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDUsA+HxH6IPdoWdP3AVVIb1z5iw3dG9MpIiXGufRdywZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTg6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjlkNjQ3OTAyLWI0YmYtNDUzNC1hYjhkLWM0YTI4OGEzNmExOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk3NDI3MzIyLWJlOGQtNGVlNy05YmE3LTUzMjg4YWM3YjdhZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDtZk+q+fE9LQhi3+XPkWXVJmhf/uBjHSOP8b/vXQwZk6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggA4ooTMXiD+ZzIScgG05VVktsXTUBD+oSFjdMoP5eNHeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg79XPezQWcHKrgkg2Latcrr9itISczNNLeu/70xv514x0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNCTb4tdCkjHoe25VSBC0Xn1+VnncNJPgbglTbwSfiZoDjlW8HReIjf7mQC5ZVckT5s4oQHyl6dYajaRVL4T09A=</c2pa:manifest></metadata></svg>
